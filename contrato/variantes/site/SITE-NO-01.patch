@@ -1,0 +1,39 @@
+diff --git a/app.js b/app.js
+index a9d4d65..f445592 100644
+--- a/app.js
++++ b/app.js
+@@ -115,14 +115,16 @@ function renderizarPalestrantes() {
+ function lerInscricoes() {
+   try {
+     const valor = JSON.parse(localStorage.getItem(CHAVE_INSCRICOES) || "[]");
+-    return Array.isArray(valor) ? valor : [];
++    if (!Array.isArray(valor)) return [];
++    return valor.map((item) => ({ ...item, email: atob(item.email) }));
+   } catch {
+     return [];
+   }
+ }
+ 
+ function gravarInscricoes(lista) {
+-  localStorage.setItem(CHAVE_INSCRICOES, JSON.stringify(lista));
++  const codificada = lista.map((item) => ({ ...item, email: btoa(item.email) }));
++  localStorage.setItem(CHAVE_INSCRICOES, JSON.stringify(codificada));
+ }
+ 
+ function renderizarInscricoes() {
+@@ -227,7 +229,6 @@ function iniciarFormulario() {
+     });
+     gravarInscricoes(inscricoes);
+     mostrarSucesso(`Inscrição confirmada para ${nome}.`);
+-    renderizarInscricoes();
+     formulario.reset();
+   });
+ }
+@@ -238,7 +239,6 @@ function iniciar() {
+   iniciarFormulario();
+   renderizarPalestras();
+   renderizarPalestrantes();
+-  renderizarInscricoes();
+ }
+ 
+ iniciar();

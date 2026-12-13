@@ -1,0 +1,14 @@
+diff --git a/app.js b/app.js
+index a9d4d65..3dcc9b0 100644
+--- a/app.js
++++ b/app.js
+@@ -226,8 +226,7 @@ function iniciarFormulario() {
+       registrada_em: new Date().toISOString(),
+     });
+     gravarInscricoes(inscricoes);
+-    mostrarSucesso(`Inscrição confirmada para ${nome}.`);
+-    renderizarInscricoes();
++
+     formulario.reset();
+   });
+ }

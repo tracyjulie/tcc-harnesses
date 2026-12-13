@@ -1,0 +1,15 @@
+{
+  "moeda": "USD",
+  "teto_por_rodada_usd": {
+    "site": 0.70,
+    "jogo": 1.40,
+    "app": 3.50
+  },
+  "tetos_cumulativos_usd": {
+    "antes_de_abrir_cenario_1": 5.50,
+    "antes_de_abrir_cenario_2": 9.50,
+    "antes_de_abrir_cenario_3": 19.00,
+    "total": 34.00
+  },
+  "regra_de_corte": "Se o custo estimado de um cenário não couber no saldo do teto cumulativo, reduz-se a ambição declarada, nunca o número de repetições do cenário que fecha. Se a janela fechar sem o cenário em curso concluído, o cenário vira trabalho futuro declarado e o anterior sustenta o trabalho."
+}

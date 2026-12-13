@@ -1,0 +1,22 @@
+{
+  "run_id": "SITE-OPENCODE-GPT-6-LUNA-P2-R1",
+  "cenario": "site",
+  "harness": "OpenCode",
+  "modelo": "gpt-6-luna",
+  "provedor": "OpenAI",
+  "prompt": "P2",
+  "repeticao": 1,
+  "inicio_utc": "2026-11-21T12:00:00Z",
+  "fim_utc": "2026-11-21T12:04:00Z",
+  "status_execucao": "completed",
+  "duracao_s": 240.123,
+  "tokens_entrada": 18342,
+  "tokens_saida": 4210,
+  "custo_usd": 0.0421,
+  "metodo_custo": "oficial_por_geracao",
+  "build": null,
+  "criterios_aprovados": null,
+  "criterios_nao_observados": null,
+  "autonomia": 100.0,
+  "observacoes": "fixture sintetica; nao e resultado do estudo; exit_code=0"
+}

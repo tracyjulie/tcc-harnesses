@@ -1,0 +1,13 @@
+diff --git a/estilos.css b/estilos.css
+index da94f20..981ef51 100644
+--- a/estilos.css
++++ b/estilos.css
+@@ -100,7 +100,7 @@ section {
+ 
+ .grade {
+   display: grid;
+-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
++  grid-template-columns: repeat(2, 230px);
+   gap: 1rem;
+   margin: 1rem 0 0;
+   padding: 0;

@@ -1,0 +1,13 @@
+diff --git a/estilos.css b/estilos.css
+index da94f20..1be6c60 100644
+--- a/estilos.css
++++ b/estilos.css
+@@ -87,7 +87,7 @@ select:focus-visible {
+ }
+ 
+ main {
+-  width: 100%;
++  width: 1400px;
+   max-width: 1100px;
+   margin: 0 auto;
+   padding: 1rem clamp(1rem, 4vw, 2rem) 3rem;

@@ -1,0 +1,13 @@
+diff --git a/app.js b/app.js
+index a9d4d65..0e4bdb7 100644
+--- a/app.js
++++ b/app.js
+@@ -211,7 +211,7 @@ function iniciarFormulario() {
+     const inscricoes = lerInscricoes();
+     const repetida = inscricoes.some(
+       (inscricao) =>
+-        String(inscricao.email).toLowerCase() === email &&
++        String(inscricao.email).toLowerCase() !== email &&
+         inscricao.palestra === palestra,
+     );
+     if (repetida) {

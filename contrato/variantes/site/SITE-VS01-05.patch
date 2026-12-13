@@ -1,0 +1,22 @@
+diff --git a/index.html b/index.html
+index ef4ba57..259d3f5 100644
+--- a/index.html
++++ b/index.html
+@@ -21,7 +21,7 @@
+       </nav>
+     </header>
+ 
+-    <main id="conteudo">
++    <div id="conteudo">
+       <section id="palestras" aria-labelledby="titulo-palestras">
+         <h2 id="titulo-palestras">Palestras</h2>
+         <div class="filtro">
+@@ -69,7 +69,7 @@
+         <p id="contagem-inscricoes" class="contagem" aria-live="polite"></p>
+         <ul id="lista-inscricoes" class="inscricoes"></ul>
+       </section>
+-    </main>
++    </div>
+ 
+     <footer class="rodape">
+       <p>TecnoIF 2026 - evento de exemplo para avaliação.</p>

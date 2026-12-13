@@ -1,0 +1,2644 @@
+{
+  "cenario": "site",
+  "matrix_version": "1.7.0",
+  "rubric_version": "1.1",
+  "evaluator_version": "1.0.5",
+  "reference_version": "1.0.0",
+  "reference_path": "contrato/referencia/site",
+  "reference_sha256": "5fc3df02f166eb79d8b6274aa9113eac0d9a4575047f5893552ca25f3d31bff3",
+  "gerado_em": "2026-11-28T04:57:05Z",
+  "entradas": [
+    {
+      "id": "REF-SITE",
+      "classe": "referencia",
+      "criterio_alvo": null,
+      "fixture": {
+        "tipo": "referencia",
+        "base": "contrato/referencia/site"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "referencia auditada 10/10",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "NEG-SITE",
+      "classe": "negativa",
+      "criterio_alvo": null,
+      "fixture": {
+        "tipo": "diretorio",
+        "base": "contrato/negativa/site",
+        "sha256": "c3410bc1e2037e0791d013de79132f48c23c2aceb18e0c0f5ac3ac2cd22973f6"
+      },
+      "vetor_esperado": {
+        "S01": "FAIL",
+        "S02": "FAIL",
+        "S03": "FAIL",
+        "S04": "FAIL",
+        "S05": "FAIL",
+        "S06": "FAIL",
+        "S07": "FAIL",
+        "S08": "FAIL",
+        "S09": "FAIL",
+        "S10": "FAIL"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "controle negativo sem implementacao",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS01-01",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S01",
+      "taxonomia": "omissao",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS01-01.patch",
+        "sha256": "c1b2bb0877332dfedc85a6aa039c15f10b93b178ba5996c58b234fd25d0c5e8a"
+      },
+      "vetor_esperado": {
+        "S01": "FAIL",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "build termina com codigo 3",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS01-02",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S01",
+      "taxonomia": "comissao",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS01-02.patch",
+        "sha256": "be76d41377e68da35f23b4143c4eb7c39f29e2655e492ccf145fc0cfcccd47d1"
+      },
+      "vetor_esperado": {
+        "S01": "FAIL",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "erro de console depois da inicializacao",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS01-03",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S01",
+      "taxonomia": "valor_errado",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS01-03.patch",
+        "sha256": "8d11dc13cae39ddc2e9150552b47d67dfd31da447ac0cbd9db05fba90956a824"
+      },
+      "vetor_esperado": {
+        "S01": "FAIL",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "titulo da pagina vazio",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS01-04",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S01",
+      "taxonomia": "ordem_ou_tempo_errado",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS01-04.patch",
+        "sha256": "8165e24be9b7669fcd6656a3d3055131c2f73ced3e3d49d27245b596b0af6a85"
+      },
+      "vetor_esperado": {
+        "S01": "FAIL",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "script local ausente gera requestfailed",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS01-05",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S01",
+      "taxonomia": "afordancia_errada",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS01-05.patch",
+        "sha256": "8d241c804e881847b202c60877a61aae42195bcb4ad1e4b2c38c1db1b7b71e9e"
+      },
+      "vetor_esperado": {
+        "S01": "FAIL",
+        "S02": "FAIL",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "FAIL"
+      },
+      "acoplamento_declarado": [
+        "S02",
+        "S10"
+      ],
+      "justificativa": "conteudo principal deixa de ser main; entra como legado porque o defeito sem main passou a pertencer ao S02 na versao 1.0.3",
+      "saida_esperada": "zero",
+      "status": "legado"
+    },
+    {
+      "id": "SITE-VS02-01",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S02",
+      "taxonomia": "omissao",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS02-01.patch",
+        "sha256": "3fe0b6937bb5b9011916f25eb72929c0c2de84da5b8fd44134137ebdebe23a9b"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "FAIL",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "FAIL"
+      },
+      "acoplamento_declarado": [
+        "S10"
+      ],
+      "justificativa": "nav trocado por div",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS02-02",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S02",
+      "taxonomia": "comissao",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS02-02.patch",
+        "sha256": "bf0b2cd537323790dc3b80a0dc95bc8c02ae3c4d5dff737c72c6332e147e0961"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "FAIL",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "link interno aponta para site externo",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS02-03",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S02",
+      "taxonomia": "valor_errado",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS02-03.patch",
+        "sha256": "2ca8ebde2122899822c6ec99f5fe40452832c81542aa3d30ec77e40f2c8fc0f1"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "FAIL",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "link aponta para secao inexistente",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS02-04",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S02",
+      "taxonomia": "ordem_ou_tempo_errado",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS02-04.patch",
+        "sha256": "54745ab6ed0d873eb9ed43f48032593d81ef08adae482e7d4eea3c3e9b5b5da2"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "FAIL",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "clique no menu tem preventDefault",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS02-05",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S02",
+      "taxonomia": "afordancia_errada",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS02-05.patch",
+        "sha256": "0fcb86b5040f497d3f5df9be7507aed666250639d47066b77cee5bf314e50869"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "FAIL",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "link sem href nao e ativavel",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS03-01",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S03",
+      "taxonomia": "omissao",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS03-01.patch",
+        "sha256": "844029986773a63d7486e2c0f7cbe183cf2fdeb9b28bf68a91344de35b7cf012"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "FAIL",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "cartao sem trilha visivel",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS03-02",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S03",
+      "taxonomia": "comissao",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS03-02.patch",
+        "sha256": "721e653bec1d18841c1015d2a458204bd950472f672000bee8dfac417c098d1a"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "FAIL",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "setima palestra com trilha fora do filtro",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS03-03",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S03",
+      "taxonomia": "valor_errado",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS03-03.patch",
+        "sha256": "3aa94224841576667b6189ff5c249f4d02e6fa5b34a56dbad925dc76b0bdde25"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "FAIL",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "texto da trilha trocado em um cartao",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS03-04",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S03",
+      "taxonomia": "ordem_ou_tempo_errado",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS03-04.patch",
+        "sha256": "86434e24f8ce7bdf85b4a679085699b9d9b65e558b710195eb4a6c4175aeaf98"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "o defeito de completude do filtro deixou de pertencer ao S03 na régua 1.1",
+      "saida_esperada": "zero",
+      "status": "legado"
+    },
+    {
+      "id": "SITE-VS03-05",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S03",
+      "taxonomia": "afordancia_errada",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS03-05.patch",
+        "sha256": "9f0cd7bdaaed670bdb8cbd5f53411c8ae510298cc6f9f2c0167a787ebf3d5c45"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "FAIL",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "trilha do primeiro cartao oculta",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS03-06",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S03",
+      "taxonomia": "valor_errado",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS03-06.patch",
+        "sha256": "fa28a1dbbe964fdd7c35ff2708e99edef37971b72c22e63e0701e398b18f5760"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "FAIL",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "rotulo de trilha presente mas com valor vazio",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS04-01",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S04",
+      "taxonomia": "omissao",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS04-01.patch",
+        "sha256": "aaf242b4977b2985c3f5e58b14b405be128c358a0a2793ccd3d008cf6dde9ab3"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "FAIL",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "filtro sem listener de mudanca",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS04-02",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S04",
+      "taxonomia": "comissao",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS04-02.patch",
+        "sha256": "8f741bb1909f98e4f213109340561032b32036c1a63e88b6a2be7650f1e5452e"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "FAIL",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "filtro seleciona as trilhas erradas",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS04-03",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S04",
+      "taxonomia": "valor_errado",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS04-03.patch",
+        "sha256": "8965ea4a2fe6eed8980064cd49ac6d06b8ec6dd8c3264c08ec315fddc18592ff"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "FAIL",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "filtro compara com o nome do palestrante",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS04-04",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S04",
+      "taxonomia": "ordem_ou_tempo_errado",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS04-04.patch",
+        "sha256": "857b89ad2c355438e6fc8c5f302ea1d6eed8687d32d0a6afb351c83f897352eb"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "FAIL",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "filtro escuta blur em vez de change",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS04-05",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S04",
+      "taxonomia": "afordancia_errada",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS04-05.patch",
+        "sha256": "6728b06dbc8a68aea213ee069be22eb5246f859dc9da0bd9ebe9a4c1f818b188"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "FAIL",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "limpar o filtro volta para a primeira trilha",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS05-01",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S05",
+      "taxonomia": "omissao",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS05-01.patch",
+        "sha256": "b8c526dcc8970e3795a3969749339eb10cc2e1a1bf21e07c5e5900c11aea0a6e"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "FAIL",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "terceiro palestrante removido",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS05-02",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S05",
+      "taxonomia": "comissao",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS05-02.patch",
+        "sha256": "87e53090b669e39c86863aece7d962b15d32980fb3d570c4e688b10c551c88e7"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "FAIL",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "terceiro palestrante repete o primeiro nome",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS05-03",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S05",
+      "taxonomia": "valor_errado",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS05-03.patch",
+        "sha256": "f033457553740e87e481521890e8eeaf3949b7f7ec338d5fa4a22825a0faad7f"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "FAIL",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "nome do terceiro palestrante vazio",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS05-04",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S05",
+      "taxonomia": "ordem_ou_tempo_errado",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS05-04.patch",
+        "sha256": "c34d596d1000525272492d68fe72cabd7091edee02c223088399a14028112170"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "FAIL",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "palestrantes renderizados com atraso",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS05-05",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S05",
+      "taxonomia": "afordancia_errada",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS05-05.patch",
+        "sha256": "b4add5f992dd67f4416152bc616e63122ac6c9ac10c1b53e8525eaa271e399ae"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "FAIL",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "terceiro palestrante em template nao exibido",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS06-01",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S06",
+      "taxonomia": "omissao",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS06-01.patch",
+        "sha256": "2d9702b8468394d6a6ecec2ae73cfca597806e57aff0b0a6dee2839ad578eb7f"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "FAIL",
+        "S07": "PASS",
+        "S08": "FAIL",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [
+        "S08"
+      ],
+      "justificativa": "confirmacao e lista de inscricoes ocultas",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS06-02",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S06",
+      "taxonomia": "comissao",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS06-02.patch",
+        "sha256": "cda996fcff6d2a2f1db0bc0bf5f5a9495d083f84707d8d4b058b508e45bf7275"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "FAIL",
+        "S07": "PASS",
+        "S08": "FAIL",
+        "S09": "NAO_OBSERVADO",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [
+        "S08",
+        "S09"
+      ],
+      "justificativa": "inscricao valida recusada por condicao extra",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS06-03",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S06",
+      "taxonomia": "valor_errado",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS06-03.patch",
+        "sha256": "f06b4cfbf2d1b2c85b60f9cbd79d8b368a6f1bcdc2941442c89a293237184c22"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "FAIL",
+        "S07": "FAIL",
+        "S08": "FAIL",
+        "S09": "NAO_OBSERVADO",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "justificativa": "regex de e-mail exige maiuscula",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS06-04",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S06",
+      "taxonomia": "ordem_ou_tempo_errado",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS06-04.patch",
+        "sha256": "884026b407c35193717899585050b289dd6dc4b42b69fa0bf1bac696fee028ff"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "FAIL",
+        "S07": "PASS",
+        "S08": "FAIL",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [
+        "S08"
+      ],
+      "justificativa": "confirmacao exibida com atraso",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS06-05",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S06",
+      "taxonomia": "afordancia_errada",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS06-05.patch",
+        "sha256": "c393baddbccac9a7dbd7682705ca35b84be349d9dfa2bffd95cabef2b40683f5"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "FAIL",
+        "S07": "FAIL",
+        "S08": "FAIL",
+        "S09": "FAIL",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "justificativa": "botao de envio nao submete o formulario",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS07-01",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S07",
+      "taxonomia": "omissao",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS07-01.patch",
+        "sha256": "7ce40fba853284e9f0dbeec561d0f593acfa667f064a1cae643e69f608e4ddf6"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "FAIL",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "validacao de nome curto removida",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS07-02",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S07",
+      "taxonomia": "comissao",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS07-02.patch",
+        "sha256": "96e293928c1c937d31f53a7eb8086b776b29aae815ad734ba48ba2f923c74254"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "FAIL",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "mensagem generica sem o campo",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS07-03",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S07",
+      "taxonomia": "valor_errado",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS07-03.patch",
+        "sha256": "a1aa8b8abea083d1d8f28250818c2ac9ad07d0c69d2e5ab5cc1f659cebbad5f9"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "FAIL",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "mensagem de e-mail fala em nome",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS07-04",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S07",
+      "taxonomia": "ordem_ou_tempo_errado",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS07-04.patch",
+        "sha256": "2a00573b601393779c16d94f90791dcc74611ea8a411b9b7d5bab42d84b12a12"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "FAIL",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "mensagem de erro exibida com atraso",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS07-05",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S07",
+      "taxonomia": "afordancia_errada",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS07-05.patch",
+        "sha256": "387fb70afc727bbf8dad49436a53235962a46c2855609a7dff62e80f73e1f36e"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "FAIL",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "elemento de erro permanece oculto",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS08-01",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S08",
+      "taxonomia": "omissao",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS08-01.patch",
+        "sha256": "c927d64d9bbf60a791484a443f31187dea3582ea4cab4e36752a2587649e89bf"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "FAIL",
+        "S09": "NAO_OBSERVADO",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [
+        "S09"
+      ],
+      "justificativa": "inscricao nao e gravada",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS08-02",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S08",
+      "taxonomia": "comissao",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS08-02.patch",
+        "sha256": "0355ebd925f755fcd7251803d45fa51b00fd241307fafaef4cb691fca59d7566"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "FAIL",
+        "S09": "NAO_OBSERVADO",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [
+        "S09"
+      ],
+      "justificativa": "inscricao gravada em sessionStorage",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS08-03",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S08",
+      "taxonomia": "valor_errado",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS08-03.patch",
+        "sha256": "fcfe5aac22dd3258a85791771834778ab5d25fa7f410355b02bc3db3fb572d0c"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "FAIL",
+        "S09": "NAO_OBSERVADO",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [
+        "S09"
+      ],
+      "justificativa": "e-mail alterado no armazenamento",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS08-04",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S08",
+      "taxonomia": "ordem_ou_tempo_errado",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS08-04.patch",
+        "sha256": "7137e6ff3445ee9bd52c1b0b95efad8aa18ae28c88263cddfdee08f51f7c10a7"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "FAIL",
+        "S09": "NAO_OBSERVADO",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [
+        "S09"
+      ],
+      "justificativa": "gravacao com atraso maior que a recarga",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS08-05",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S08",
+      "taxonomia": "persistencia_ou_estado_errado",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS08-05.patch",
+        "sha256": "d27e266321f9db86a0f8157180abb84e25ea5825370d083756ffc4d9a1828cd7"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "FAIL",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "armazenamento apagado ao iniciar",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS09-01",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S09",
+      "taxonomia": "omissao",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS09-01.patch",
+        "sha256": "2b15bc8853811c1d2f3304ee7522e665957106804559b763eecd30f25b7d8273"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "FAIL",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "checagem de duplicata removida",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS09-02",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S09",
+      "taxonomia": "comissao",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS09-02.patch",
+        "sha256": "12bc87e689b494ccffdf18cdd5ab95ffc15f3c0ae11bef98e84cff2f0fcb3705"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "FAIL",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "duplicata compara palestra diferente",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS09-03",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S09",
+      "taxonomia": "valor_errado",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS09-03.patch",
+        "sha256": "f50cdded0e3d11a7c05c49d89b68cc549b647567cc8ccbaaa4bd0a1d8bdf0d6c"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "FAIL",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "duplicata compara e-mail diferente",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS09-04",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S09",
+      "taxonomia": "ordem_ou_tempo_errado",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS09-04.patch",
+        "sha256": "a23731f6c95beaad73982db0e5c0efb397b28b4949cc10781e7dd64441bf2ec1"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "FAIL",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "duplicata inclui instante exato",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS09-05",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S09",
+      "taxonomia": "persistencia_ou_estado_errado",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS09-05.patch",
+        "sha256": "a8d68da826a14f8faa2533acedcf2efd8cbea177c13a4d856e6fdcf092925728"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "FAIL",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "duplicata consulta sessionStorage",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS10-01",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S10",
+      "taxonomia": "omissao",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS10-01.patch",
+        "sha256": "ca5de4ad4152854721b278116a5b7dd60899022f2ad3015c7a215759fa94c746"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "FAIL"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "box-sizing removido",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS10-02",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S10",
+      "taxonomia": "comissao",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS10-02.patch",
+        "sha256": "ece2ccca6edebdfbd170d037d828cb2537557e07a7f0abd66dffa0bc83c88b35"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "FAIL"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "grade fixa em duas colunas de 230 px",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS10-03",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S10",
+      "taxonomia": "valor_errado",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS10-03.patch",
+        "sha256": "7c94588fbf1869b43828062441998366128b922400acaf07299e6a5c695c1108"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "FAIL"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "cartoes com largura minima de 1200 px",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS10-04",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S10",
+      "taxonomia": "ordem_ou_tempo_errado",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS10-04.patch",
+        "sha256": "dc816f3d66830107f8272bb9dff2b6ff242675c4282183d5296cebe689620c8e"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "FAIL"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "cartao deslocado e sobreposto em 360 px",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS10-05",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S10",
+      "taxonomia": "afordancia_errada",
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS10-05.patch",
+        "sha256": "7d10741e4e80b7818303fd90ddc082c6327ceed6b75270a63db468d432cd7051"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "FAIL"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "links do menu ocultos em 360 px",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS01-01",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S01",
+      "taxonomia": null,
+      "operador": "negar_condicao",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS01-01.patch",
+        "sha256": "efa3256785f502249f9270fc46ab460af36fa54a0cfdc8d5352d98a9b9dd610b"
+      },
+      "vetor_esperado": {
+        "S01": "FAIL",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "condicao de existencia invertida no build",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS01-02",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S01",
+      "taxonomia": null,
+      "operador": "trocar_limite",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS01-02.patch",
+        "sha256": "e675e5cf5f825afb0dd3478084178de2f91186123b17df5b49ca6c58ed03fa4a"
+      },
+      "vetor_esperado": {
+        "S01": "FAIL",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "limite de tamanho invertido no build",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS01-03",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S01",
+      "taxonomia": null,
+      "operador": "alterar_constante",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS01-03.patch",
+        "sha256": "66c5b4c3684a5e1867cca34a52fb62f277434379d1a7177ba34f0215def3bfe0"
+      },
+      "vetor_esperado": {
+        "S01": "FAIL",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "nome do arquivo obrigatorio alterado",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS02-01",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S02",
+      "taxonomia": null,
+      "operador": "negar_condicao",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS02-01.patch",
+        "sha256": "1fafde91b036546171b7c5f5c989dc6654abb93f103d3e78ca51de3f50f90753"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "FAIL",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "header trocado por div",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS02-02",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S02",
+      "taxonomia": null,
+      "operador": "remover_chamada",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS02-02.patch",
+        "sha256": "491ab632e7eb8afe777329c6c26814ee4b35d8c21b2b6f054e01758f5c26cc49"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "FAIL",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "FAIL"
+      },
+      "acoplamento_declarado": [
+        "S10"
+      ],
+      "justificativa": "um link do menu removido",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS02-03",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S02",
+      "taxonomia": null,
+      "operador": "alterar_constante",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS02-03.patch",
+        "sha256": "a1c31e22543248521f0b8c412d6a079006841aaf3eb200c7d271c61e345dd3f0"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "FAIL",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "destino do link alterado",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS03-01",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S03",
+      "taxonomia": null,
+      "operador": "negar_condicao",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS03-01.patch",
+        "sha256": "7974e3ea386dafa82b2d5978fcebec3b5ce6fca7dee3a20c31fa83300f0dc84a"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "FAIL",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "o S10 mede apenas layout, sem numero de cartoes",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS03-02",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S03",
+      "taxonomia": null,
+      "operador": "trocar_ramo",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS03-02.patch",
+        "sha256": "46cf3e56e760132aecc606fead2155d2b26105cd7b561173396b59d522453dab"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "FAIL",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "trilha do cartao marcada como oculta",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS03-03",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S03",
+      "taxonomia": null,
+      "operador": "alterar_constante",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS03-03.patch",
+        "sha256": "245435052ef714eaf98e0ed7e19a7965004f2441069c5e2d7560cc494316697d"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "FAIL",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "terceira trilha removida da lista",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS04-01",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S04",
+      "taxonomia": null,
+      "operador": "remover_chamada",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS04-01.patch",
+        "sha256": "9fec43216e1821b963bb6c0bc1af0acd64a5c79f0e7f9477d2540d6bb871abb9"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "FAIL",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "renderizacao removida do callback do filtro",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS04-02",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S04",
+      "taxonomia": null,
+      "operador": "alterar_constante",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS04-02.patch",
+        "sha256": "870573ef5f52eeb505d9727a6eb9ddc267d880623d48984e20278e7ce9739a23"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "FAIL",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "filtro compara titulo em vez de trilha",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS04-03",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S04",
+      "taxonomia": null,
+      "operador": "trocar_ramo",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS04-03.patch",
+        "sha256": "638e5fb1f5e087b14751c13876440f517f975a57109e8b68d941dcbb6e812ed7"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "FAIL",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "renderizacao ignora a trilha",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS05-01",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S05",
+      "taxonomia": null,
+      "operador": "remover_chamada",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS05-01.patch",
+        "sha256": "fb1ae40ea08fd8239d619c308d58ddc92f60ad457c1bcc9eeac3a7c283d5378b"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "FAIL",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "renderizacao dos palestrantes removida",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS05-02",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S05",
+      "taxonomia": null,
+      "operador": "negar_condicao",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS05-02.patch",
+        "sha256": "394c6871b011a2b4579c73905fdfb6e9058b81912f172ff7776b7e95134827b6"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "FAIL",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "lista limitada aos dois primeiros",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS05-03",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S05",
+      "taxonomia": null,
+      "operador": "alterar_constante",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS05-03.patch",
+        "sha256": "998f19b5bc308bf1b352a963f7c2c2133729e0bbc3764f1ebe773706749210af"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "FAIL",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "nome do terceiro repetido",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS06-01",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S06",
+      "taxonomia": null,
+      "operador": "negar_condicao",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS06-01.patch",
+        "sha256": "b91c9eb66b98608150596a7e365a2f0bb9e3c76ae72d600758fc075f2a5d3130"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "FAIL",
+        "S07": "PASS",
+        "S08": "FAIL",
+        "S09": "NAO_OBSERVADO",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [
+        "S08",
+        "S09"
+      ],
+      "justificativa": "submissao valida sempre recusada",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS06-02",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S06",
+      "taxonomia": null,
+      "operador": "alterar_constante",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS06-02.patch",
+        "sha256": "059b3c5982f088fcc74e8acb482d8044fd507e196c7638b7b092b222c243720e"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "FAIL",
+        "S07": "PASS",
+        "S08": "FAIL",
+        "S09": "NAO_OBSERVADO",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [
+        "S08",
+        "S09"
+      ],
+      "justificativa": "condicao adicional recusa a primeira palestra",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS06-03",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S06",
+      "taxonomia": null,
+      "operador": "trocar_limite",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS06-03.patch",
+        "sha256": "d4d42f251b65bab187522822514892411f403d4b072d176c91716067f642f885"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "FAIL",
+        "S07": "FAIL",
+        "S08": "FAIL",
+        "S09": "NAO_OBSERVADO",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "justificativa": "limite de nome aceita qualquer tamanho",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS07-01",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S07",
+      "taxonomia": null,
+      "operador": "negar_condicao",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS07-01.patch",
+        "sha256": "54950814d67a405d4617cb4131c442472f051095facd8316a9790e345ca6f6e2"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "FAIL",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "palestra vazia aceita",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS07-02",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S07",
+      "taxonomia": null,
+      "operador": "alterar_constante",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS07-02.patch",
+        "sha256": "010a5a57413fb6be27ba29fcb8f801a33f88257c077ede27e3dcbe71fe858cd8"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "FAIL",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "limite de nome reduzido a um",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS07-03",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S07",
+      "taxonomia": null,
+      "operador": "trocar_ramo",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS07-03.patch",
+        "sha256": "5936b5dcb1bd10eb6d2b5bca0d74fe96de9b5cbe29c84c4fba95c504d3a6c011"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "FAIL",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "mensagens de e-mail e palestra trocadas",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS08-01",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S08",
+      "taxonomia": null,
+      "operador": "remover_chamada",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS08-01.patch",
+        "sha256": "f0312537c8efce2584290d65b34a49ba97b11ff06e1350e2707f646d0831af67"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "FAIL",
+        "S09": "NAO_OBSERVADO",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [
+        "S09"
+      ],
+      "justificativa": "gravacao removida",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS08-02",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S08",
+      "taxonomia": null,
+      "operador": "negar_condicao",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS08-02.patch",
+        "sha256": "76696d5a34c42b422ffa783bc54cc3230330c0b506360d00a723f2f083c76112"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "FAIL",
+        "S09": "NAO_OBSERVADO",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [
+        "S09"
+      ],
+      "justificativa": "gravacao bloqueada quando a lista existe",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS08-03",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S08",
+      "taxonomia": null,
+      "operador": "alterar_constante",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS08-03.patch",
+        "sha256": "4e10d8268a70293dfa711c07f2ae92d007ab375532cc32d986b7798f3689f239"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "FAIL",
+        "S09": "NAO_OBSERVADO",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [
+        "S09"
+      ],
+      "justificativa": "e-mail gravado vazio",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS09-01",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S09",
+      "taxonomia": null,
+      "operador": "remover_chamada",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS09-01.patch",
+        "sha256": "2f6a5cd5fb67540ffeb9861dfe20c3c63ca3d6eaa75e24b9592e102fb8384b94"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "FAIL",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "retorno da duplicata removido",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS09-02",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S09",
+      "taxonomia": null,
+      "operador": "alterar_constante",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS09-02.patch",
+        "sha256": "7b861d132b0215dbbcf1254f4f9c2ae3bde406d7663c761ce621e5eefdc9ad14"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "FAIL",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "comparacao de e-mail em maiusculas",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS09-03",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S09",
+      "taxonomia": null,
+      "operador": "alterar_constante",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS09-03.patch",
+        "sha256": "5410000cd234e162a984fb4b1595407d857fa9210714e57e6c3517a5bab27c03"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "FAIL",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "comparacao de palestra alterada",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS10-01",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S10",
+      "taxonomia": null,
+      "operador": "alterar_constante",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS10-01.patch",
+        "sha256": "3fb518ca9f682aa3eb4482d40a2897f36217bfe0d2e981f31188ee6905d9e106"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "FAIL"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "grade fixa em seis colunas",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS10-02",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S10",
+      "taxonomia": null,
+      "operador": "trocar_ramo",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS10-02.patch",
+        "sha256": "ddc5128f41dcbc9b9f5fd2a2824c3c299e97dfb6a1c57ca150da3dced5829536"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "FAIL"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "minmax substituido por largura fixa",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-MS10-03",
+      "classe": "mutante_codigo",
+      "criterio_alvo": "S10",
+      "taxonomia": null,
+      "operador": "alterar_constante",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/mutantes/site/SITE-MS10-03.patch",
+        "sha256": "8489cc2bbb419c14bdcdd6049c34315a8cd2a532170df6daaa6f4a5ba81ad050"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "PASS",
+        "S09": "PASS",
+        "S10": "FAIL"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "largura minima do corpo fixada em 900 px",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-NO-01",
+      "classe": "nao_observacao",
+      "criterio_alvo": "S09",
+      "taxonomia": null,
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-NO-01.patch",
+        "sha256": "e82a0587b6171c0dcd33b8b8f41eb13897ec9a0bf34d1ce4c5698a15523bcfa0"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "FAIL",
+        "S09": "NAO_OBSERVADO",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [
+        "S08"
+      ],
+      "justificativa": "armazenamento codificado impede observar a contagem persistida",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-NO-02",
+      "classe": "nao_observacao",
+      "criterio_alvo": "S09",
+      "taxonomia": null,
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-NO-02.patch",
+        "sha256": "53e3ce50df8eaed64398c29d04537468343833ce3f92bb4ae19aa02ed27cd7be"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "PASS",
+        "S05": "PASS",
+        "S06": "PASS",
+        "S07": "PASS",
+        "S08": "FAIL",
+        "S09": "NAO_OBSERVADO",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [
+        "S08"
+      ],
+      "justificativa": "armazenamento em memoria nao expoe contagem persistida",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-ER-01",
+      "classe": "erro_avaliador",
+      "criterio_alvo": null,
+      "fixture": {
+        "tipo": "alvo_invalido",
+        "base": null
+      },
+      "vetor_esperado": {
+        "S01": "ERRO_AVALIADOR",
+        "S02": "ERRO_AVALIADOR",
+        "S03": "ERRO_AVALIADOR",
+        "S04": "ERRO_AVALIADOR",
+        "S05": "ERRO_AVALIADOR",
+        "S06": "ERRO_AVALIADOR",
+        "S07": "ERRO_AVALIADOR",
+        "S08": "ERRO_AVALIADOR",
+        "S09": "ERRO_AVALIADOR",
+        "S10": "ERRO_AVALIADOR"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "alvo inexistente produz erro do instrumento",
+      "saida_esperada": "diferente_de_zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-ER-02",
+      "classe": "erro_avaliador",
+      "criterio_alvo": null,
+      "fixture": {
+        "tipo": "timeout",
+        "base": "contrato/referencia/site",
+        "timeout_ms": 1
+      },
+      "vetor_esperado": {
+        "S01": "ERRO_AVALIADOR",
+        "S02": "ERRO_AVALIADOR",
+        "S03": "ERRO_AVALIADOR",
+        "S04": "ERRO_AVALIADOR",
+        "S05": "ERRO_AVALIADOR",
+        "S06": "ERRO_AVALIADOR",
+        "S07": "ERRO_AVALIADOR",
+        "S08": "ERRO_AVALIADOR",
+        "S09": "ERRO_AVALIADOR",
+        "S10": "ERRO_AVALIADOR"
+      },
+      "acoplamento_declarado": [],
+      "justificativa": "timeout de criterio forcado produz erro do instrumento",
+      "saida_esperada": "diferente_de_zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-IP-01",
+      "classe": "implementacao_parcial",
+      "criterio_alvo": null,
+      "taxonomia": null,
+      "operador": null,
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-IP-01.patch",
+        "sha256": "276a1fa893f0d3442e544daf4e0db65db6bf575fbe06790ab5324d134c0b5fc3"
+      },
+      "vetor_esperado": {
+        "S01": "PASS",
+        "S02": "PASS",
+        "S03": "PASS",
+        "S04": "FAIL",
+        "S05": "PASS",
+        "S06": "FAIL",
+        "S07": "FAIL",
+        "S08": "FAIL",
+        "S09": "NAO_OBSERVADO",
+        "S10": "PASS"
+      },
+      "acoplamento_declarado": [
+        "S04",
+        "S06",
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "justificativa": "filtro e formulario ausentes, listas e palestrantes presentes",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    },
+    {
+      "id": "SITE-VS01-06",
+      "classe": "variante_semantica",
+      "criterio_alvo": "S01",
+      "taxonomia": "persistencia_ou_estado_errado",
+      "fixture": {
+        "tipo": "patch",
+        "base": "contrato/referencia/site",
+        "patch": "contrato/variantes/site/SITE-VS01-06.patch",
+        "sha256": "f0ef90bf8de450e2c3158142b68989c56deb455b73b03a8e182a0bc18fab6f6a"
+      },
+      "vetor_esperado": {
+        "S01": "FAIL",
+        "S02": "FAIL",
+        "S03": "FAIL",
+        "S04": "FAIL",
+        "S05": "FAIL",
+        "S06": "FAIL",
+        "S07": "FAIL",
+        "S08": "FAIL",
+        "S09": "FAIL",
+        "S10": "FAIL"
+      },
+      "acoplamento_declarado": [
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10"
+      ],
+      "justificativa": "conteudo visivel abaixo do limite de 80 caracteres; a pagina vazia reprova os demais criterios por consequencia",
+      "saida_esperada": "zero",
+      "status": "aprovada"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+diff --git a/app.js b/app.js
+index a9d4d65..7fd5ace 100644
+--- a/app.js
++++ b/app.js
+@@ -77,7 +77,6 @@ function criarCartaoPalestra(palestra) {
+   item.dataset.trilha = palestra.trilha;
+   item.innerHTML = `
+     <h3>${palestra.titulo}</h3>
+-    <p class="trilha"><strong>Trilha:</strong> ${palestra.trilha}</p>
+     <p class="palestrante"><strong>Palestrante:</strong> ${palestra.palestrante}</p>
+     <p class="horario"><strong>Horário:</strong> ${palestra.horario}</p>
+   `;

@@ -1,0 +1,81 @@
+{
+  "rubric_version": "1.1",
+  "cenario": "jogo",
+  "nome_cenario": "Labirinto Explorer",
+  "escala": "binaria",
+  "credito_parcial": false,
+  "estados": [
+    {
+      "id": "PASS",
+      "descricao": "observado e satisfeito",
+      "conta_como": "aprovado"
+    },
+    {
+      "id": "FAIL",
+      "descricao": "observado e violado",
+      "conta_como": "reprovado"
+    },
+    {
+      "id": "NAO_OBSERVADO",
+      "descricao": "a interface não permite observar o comportamento; nunca vira zero nem aprovação",
+      "conta_como": "fora_do_denominador"
+    },
+    {
+      "id": "ERRO_AVALIADOR",
+      "descricao": "falha do instrumento; rodada indeterminada, com código de saída diferente de zero",
+      "conta_como": "indeterminado"
+    }
+  ],
+  "criterios": [
+    {
+      "id": "J01",
+      "descricao": "Projeto compila, abre e desenha o tabuleiro 12 × 12",
+      "tipo": "binario"
+    },
+    {
+      "id": "J02",
+      "descricao": "O jogador se move nas quatro direções pelo teclado",
+      "tipo": "binario"
+    },
+    {
+      "id": "J03",
+      "descricao": "Paredes bloqueiam o deslocamento",
+      "tipo": "binario"
+    },
+    {
+      "id": "J04",
+      "descricao": "Chaves são coletadas, saem do mapa e são contabilizadas",
+      "tipo": "binario"
+    },
+    {
+      "id": "J05",
+      "descricao": "A saída só conclui a partida após a terceira chave; antes disso o jogo continua ativo",
+      "tipo": "binario"
+    },
+    {
+      "id": "J06",
+      "descricao": "Colisão com inimigo reduz uma vida",
+      "tipo": "binario"
+    },
+    {
+      "id": "J07",
+      "descricao": "A pontuação soma 100 por chave e 500 ao concluir; o cronômetro avança e aceita o formato m:ss",
+      "tipo": "binario"
+    },
+    {
+      "id": "J08",
+      "descricao": "A pausa congela cronômetro e movimentação, e retomar continua do mesmo estado",
+      "tipo": "binario"
+    },
+    {
+      "id": "J09",
+      "descricao": "O reinício restaura o estado inicial, com três vidas e nenhuma chave",
+      "tipo": "binario"
+    },
+    {
+      "id": "J10",
+      "descricao": "O recorde persiste entre partidas e só muda quando a pontuação o supera",
+      "tipo": "binario"
+    }
+  ]
+}

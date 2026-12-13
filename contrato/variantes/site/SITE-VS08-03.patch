@@ -1,0 +1,14 @@
+diff --git a/app.js b/app.js
+index a9d4d65..7166384 100644
+--- a/app.js
++++ b/app.js
+@@ -122,7 +122,8 @@ function lerInscricoes() {
+ }
+ 
+ function gravarInscricoes(lista) {
+-  localStorage.setItem(CHAVE_INSCRICOES, JSON.stringify(lista));
++  const alterada = lista.map((item) => ({ ...item, email: btoa(item.email) }));
++  localStorage.setItem(CHAVE_INSCRICOES, JSON.stringify(alterada));
+ }
+ 
+ function renderizarInscricoes() {

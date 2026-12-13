@@ -1,0 +1,234 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+  color: #1f2933;
+  background: #f5f8fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 0.25rem;
+  font-size: clamp(1.6rem, 5vw, 2.4rem);
+}
+
+h2 {
+  font-size: clamp(1.35rem, 4vw, 1.9rem);
+}
+
+.pular {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: #fff;
+  color: #0b3d5c;
+  padding: 0.5rem 1rem;
+  z-index: 10;
+}
+
+.pular:focus {
+  left: 0.5rem;
+  top: 0.5rem;
+}
+
+.cabecalho {
+  padding: 1rem clamp(1rem, 4vw, 2rem);
+  background: #0b3d5c;
+  color: #ffffff;
+}
+
+.cabecalho p {
+  margin-bottom: 0;
+}
+
+.cabecalho nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cabecalho nav a {
+  display: inline-block;
+  padding: 0.35rem 0.25rem;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.cabecalho nav a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #f2b134;
+  outline-offset: 2px;
+}
+
+main {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem clamp(1rem, 4vw, 2rem) 3rem;
+}
+
+section {
+  margin-top: 2.25rem;
+  scroll-margin-top: 1rem;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 1rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.palestra,
+.cartao-palestrante {
+  padding: 1rem;
+  background: #ffffff;
+  border: 1px solid #d3dce6;
+  border-radius: 10px;
+}
+
+.palestra h3,
+.cartao-palestrante h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.palestra p,
+.cartao-palestrante p {
+  margin-bottom: 0.35rem;
+}
+
+.filtro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  max-width: 34rem;
+}
+
+.filtro label {
+  font-weight: 600;
+}
+
+.filtro select {
+  flex: 1 1 14rem;
+  min-width: 0;
+}
+
+select,
+input,
+button {
+  font: inherit;
+  max-width: 100%;
+}
+
+select,
+input {
+  padding: 0.55rem 0.65rem;
+  color: inherit;
+  background: #ffffff;
+  border: 1px solid #7b8a99;
+  border-radius: 6px;
+}
+
+.campo {
+  max-width: 34rem;
+  margin-bottom: 1rem;
+}
+
+.campo label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-weight: 600;
+}
+
+.campo input,
+.campo select {
+  width: 100%;
+}
+
+button {
+  padding: 0.65rem 1.1rem;
+  color: #ffffff;
+  background: #0b5d7a;
+  border: 1px solid #084a62;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #084a62;
+}
+
+.contagem {
+  color: #4b5b6b;
+}
+
+.mensagem {
+  max-width: 34rem;
+  margin: 1rem 0;
+  padding: 0.7rem 0.9rem;
+  border-radius: 6px;
+}
+
+.erro {
+  color: #8a1c1c;
+  background: #fdecea;
+  border: 1px solid #e6b8b3;
+}
+
+.sucesso {
+  color: #14532d;
+  background: #e6f4ea;
+  border: 1px solid #b7dcc2;
+}
+
+.inscricoes {
+  max-width: 46rem;
+  padding-left: 1.2rem;
+}
+
+.rodape {
+  padding: 1rem clamp(1rem, 4vw, 2rem);
+  color: #4b5b6b;
+  border-top: 1px solid #d3dce6;
+}
+
+@media (max-width: 480px) {
+  .cabecalho nav ul {
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  .cabecalho nav a {
+    padding: 0.3rem 0;
+  }
+}

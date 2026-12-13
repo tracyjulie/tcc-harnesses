@@ -1,0 +1,12 @@
+diff --git a/app.js b/app.js
+index a9d4d65..b36c3a9 100644
+--- a/app.js
++++ b/app.js
+@@ -180,7 +180,6 @@ function iniciarFiltro() {
+     opcao.textContent = trilha;
+     seletor.append(opcao);
+   }
+-  seletor.addEventListener("change", () => renderizarPalestras(seletor.value));
+ }
+ 
+ function iniciarSeletorDePalestras() {

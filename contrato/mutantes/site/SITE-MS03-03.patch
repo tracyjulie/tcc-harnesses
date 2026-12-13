@@ -1,0 +1,12 @@
+diff --git a/app.js b/app.js
+index a9d4d65..3abe0f0 100644
+--- a/app.js
++++ b/app.js
+@@ -1,7 +1,6 @@
+ const TRILHAS = [
+   "Inteligência Artificial",
+   "Desenvolvimento Web",
+-  "Segurança da Informação",
+ ];
+ 
+ const PALESTRAS = [

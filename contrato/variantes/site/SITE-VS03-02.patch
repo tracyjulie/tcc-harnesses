@@ -1,0 +1,18 @@
+diff --git a/app.js b/app.js
+index a9d4d65..ddbfbd4 100644
+--- a/app.js
++++ b/app.js
+@@ -47,6 +47,13 @@ const PALESTRAS = [
+     palestrante: "Carla Nogueira",
+     horario: "15:00",
+   },
++  {
++    id: "blockchain",
++    titulo: "Contratos inteligentes",
++    trilha: "Blockchain",
++    palestrante: "Ana Beatriz Lima",
++    horario: "16:30",
++  },
+ ];
+ 
+ const PALESTRANTES = [

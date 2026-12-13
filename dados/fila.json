@@ -1,0 +1,15 @@
+{
+  "filas": {
+    "site": {
+      "caminho": "dados/fila-site.csv",
+      "n_linhas": 81,
+      "sha256": "e98ce40579373196777f00012dba3ad71a57765f4bfa688616f261ffdab740f4"
+    }
+  },
+  "arquivados": {
+    "app": "dados/fila-app.csv arquivado fora do repositorio em 10/12/2026",
+    "jogo": "dados/fila-jogo.csv arquivado fora do repositorio em 10/12/2026"
+  },
+  "gerado_em_utc": "2026-11-22T19:37:21Z",
+  "semente_base": 20261122
+}

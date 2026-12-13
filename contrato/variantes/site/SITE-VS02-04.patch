@@ -1,0 +1,9 @@
+diff --git a/app.js b/app.js
+index a9d4d65..d183a47 100644
+--- a/app.js
++++ b/app.js
+@@ -242,3 +242,4 @@ function iniciar() {
+ }
+ 
+ iniciar();
++document.querySelector('nav').addEventListener('click', (evento) => evento.preventDefault());

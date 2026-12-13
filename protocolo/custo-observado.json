@@ -1,0 +1,758 @@
+{
+  "schema": "tcc-harnesses/custo-observado/v1",
+  "moeda": "USD",
+  "fonte": "OpenRouter: POST /api/v1/analytics/query + GET /api/v1/generation (modo coleta)",
+  "arquivo_fonte": "/home/<usuario>/<diretorio-do-corpus>/protocolo/evidencias/coleta/geracoes-oficiais-etapa1-20261121T005028Z.json",
+  "fonte_sha256": "84e124ddc24ad6bc8c04f1e5b46ba22c5952714d1a28b01bd5330ed7dbb3a9c6",
+  "fonte_hash_resultado": "d16990e82f663331e1ac80ac6c5e92a5bb49b93fd7eb919ecfc1391aae8ae2a4",
+  "gerado_em_utc": "2026-11-21T00:53:22Z",
+  "derivado_em_utc": "2026-11-24T00:54:49Z",
+  "metodo": "soma de total_cost de cada geração atribuída a cada run pelo arquivo oficial; média aritmética por run; estimativa 9router separada e não oficial",
+  "metodo_oficial_hibrido": {
+    "nome": "oficial_por_geracao_usagehistory",
+    "fonte_valor_oficial": "OpenRouter, GET /api/v1/generation, campos total_cost, provider_name e model",
+    "indice": "tabela usageHistory do 9router, somente ids das gerações dentro da janela",
+    "custo_estimado": "campo cost da tabela usageHistory em custo_estimado_usd; informativo e nunca oficial",
+    "eh_total_cost_oficial_openrouter": true,
+    "vinculo_por_geracao": true,
+    "regra_de_nulo": "chave do OpenRouter ausente ou qualquer id não resolvido deixa soma_custo_usd nulo; nunca zero"
+  },
+  "separacao_valores": {
+    "custo_oficial_usd": "total_cost do OpenRouter; único valor admitido em custo_usd, no teto por rodada e no acumulado oficial",
+    "custo_9router_usd": "cost da tabela usageHistory; informativo, nunca somado ao teto nem ao acumulado oficial"
+  },
+  "totais": {
+    "n_runs": 27,
+    "n_geracoes": 447,
+    "n_atribuidas_estritas": 447,
+    "n_ambiguas": 0,
+    "n_sem_custo": 0,
+    "soma_usd": 0.603755795
+  },
+  "acumulado": {
+    "usd": 0.603755795,
+    "escopo": "site, etapa 1, 27 rodadas; corpus fora deste repositório",
+    "descricao": "custo oficial já observado antes dos pilotos de jogo e aplicação; base para o saldo acumulado dos portões de etapa"
+  },
+  "estimativa_9router": {
+    "valor_usd": 0.899721,
+    "razao_para_oficial": 1.490207,
+    "eh_oficial": false,
+    "fonte": "9router, livro-razão de consumo; registrada apenas como estimativa/teto"
+  },
+  "por_cenario": {
+    "site": {
+      "n_runs": 27,
+      "soma_usd": 0.603755795,
+      "media_por_run_usd": 0.022361325741,
+      "oficial": true
+    },
+    "jogo": {
+      "n_runs": 0,
+      "soma_usd": null,
+      "media_por_run_usd": null,
+      "oficial": false,
+      "motivo": "sem custo oficial observado para o cenário; usar teto por rodada como limite conservador"
+    },
+    "app": {
+      "n_runs": 0,
+      "soma_usd": null,
+      "media_por_run_usd": null,
+      "oficial": false,
+      "motivo": "sem custo oficial observado para o cenário; usar teto por rodada como limite conservador"
+    }
+  },
+  "por_modelo": {
+    "DEEPSEEK": {
+      "n": 9,
+      "soma_usd": 0.117996115,
+      "media_usd": 0.013110679444
+    },
+    "HAIKU": {
+      "n": 9,
+      "soma_usd": 0.361653965,
+      "media_usd": 0.040183773889
+    },
+    "LUNA": {
+      "n": 9,
+      "soma_usd": 0.124105715,
+      "media_usd": 0.013789523889
+    }
+  },
+  "por_harness": {
+    "claude-code": {
+      "n": 9,
+      "soma_usd": 0.24416816,
+      "media_usd": 0.027129795556
+    },
+    "codex": {
+      "n": 9,
+      "soma_usd": 0.248818481,
+      "media_usd": 0.027646497889
+    },
+    "opencode": {
+      "n": 9,
+      "soma_usd": 0.110769154,
+      "media_usd": 0.012307683778
+    }
+  },
+  "por_prompt": {
+    "P1": {
+      "n": 9,
+      "soma_usd": 0.180146808,
+      "media_usd": 0.020016312
+    },
+    "P2": {
+      "n": 9,
+      "soma_usd": 0.187596244,
+      "media_usd": 0.020844027111
+    },
+    "P3": {
+      "n": 9,
+      "soma_usd": 0.236012743,
+      "media_usd": 0.026223638111
+    }
+  },
+  "por_modelo_prompt": {
+    "DEEPSEEK|P1": {
+      "n": 3,
+      "soma_usd": 0.036069863,
+      "media_usd": 0.012023287667
+    },
+    "DEEPSEEK|P2": {
+      "n": 3,
+      "soma_usd": 0.036911989,
+      "media_usd": 0.012303996333
+    },
+    "DEEPSEEK|P3": {
+      "n": 3,
+      "soma_usd": 0.045014263,
+      "media_usd": 0.015004754333
+    },
+    "HAIKU|P1": {
+      "n": 3,
+      "soma_usd": 0.110793975,
+      "media_usd": 0.036931325
+    },
+    "HAIKU|P2": {
+      "n": 3,
+      "soma_usd": 0.11310217,
+      "media_usd": 0.037700723333
+    },
+    "HAIKU|P3": {
+      "n": 3,
+      "soma_usd": 0.13775782,
+      "media_usd": 0.045919273333
+    },
+    "LUNA|P1": {
+      "n": 3,
+      "soma_usd": 0.03328297,
+      "media_usd": 0.011094323333
+    },
+    "LUNA|P2": {
+      "n": 3,
+      "soma_usd": 0.037582085,
+      "media_usd": 0.012527361667
+    },
+    "LUNA|P3": {
+      "n": 3,
+      "soma_usd": 0.05324066,
+      "media_usd": 0.017746886667
+    }
+  },
+  "por_celula": {
+    "claude-code|DEEPSEEK|P1": {
+      "custo_usd": 0.01716333,
+      "run_id": "SITE-CLAUDE-DEEPSEEK-P1-R01",
+      "n_geracoes": 36,
+      "tokens_total": 714865.0,
+      "provider": "deepinfra"
+    },
+    "claude-code|DEEPSEEK|P2": {
+      "custo_usd": 0.013814525,
+      "run_id": "SITE-CLAUDE-DEEPSEEK-P2-R01",
+      "n_geracoes": 23,
+      "tokens_total": 315853.0,
+      "provider": "deepinfra"
+    },
+    "claude-code|DEEPSEEK|P3": {
+      "custo_usd": 0.01037063,
+      "run_id": "SITE-CLAUDE-DEEPSEEK-P3-R01",
+      "n_geracoes": 15,
+      "tokens_total": 193767.0,
+      "provider": "deepinfra"
+    },
+    "claude-code|HAIKU|P1": {
+      "custo_usd": 0.044514,
+      "run_id": "SITE-CLAUDE-HAIKU-P1-R01",
+      "n_geracoes": 10,
+      "tokens_total": 253808.0,
+      "provider": "anthropic"
+    },
+    "claude-code|HAIKU|P2": {
+      "custo_usd": 0.0519545,
+      "run_id": "SITE-CLAUDE-HAIKU-P2-R01",
+      "n_geracoes": 13,
+      "tokens_total": 329353.0,
+      "provider": "anthropic"
+    },
+    "claude-code|HAIKU|P3": {
+      "custo_usd": 0.0601231,
+      "run_id": "SITE-CLAUDE-HAIKU-P3-R01",
+      "n_geracoes": 12,
+      "tokens_total": 347431.0,
+      "provider": "anthropic"
+    },
+    "claude-code|LUNA|P1": {
+      "custo_usd": 0.009784375,
+      "run_id": "SITE-CLAUDE-LUNA-P1-R01",
+      "n_geracoes": 13,
+      "tokens_total": 171326.0,
+      "provider": "openai"
+    },
+    "claude-code|LUNA|P2": {
+      "custo_usd": 0.009376995,
+      "run_id": "SITE-CLAUDE-LUNA-P2-R01",
+      "n_geracoes": 9,
+      "tokens_total": 108005.0,
+      "provider": "openai"
+    },
+    "claude-code|LUNA|P3": {
+      "custo_usd": 0.027066705,
+      "run_id": "SITE-CLAUDE-LUNA-P3-R01",
+      "n_geracoes": 13,
+      "tokens_total": 205207.0,
+      "provider": "openai"
+    },
+    "codex|DEEPSEEK|P1": {
+      "custo_usd": 0.012097393,
+      "run_id": "SITE-CODEX-DEEPSEEK-P1-R01",
+      "n_geracoes": 17,
+      "tokens_total": 347228.0,
+      "provider": "deepinfra"
+    },
+    "codex|DEEPSEEK|P2": {
+      "custo_usd": 0.015431243,
+      "run_id": "SITE-CODEX-DEEPSEEK-P2-R01",
+      "n_geracoes": 31,
+      "tokens_total": 772539.0,
+      "provider": "deepinfra"
+    },
+    "codex|DEEPSEEK|P3": {
+      "custo_usd": 0.02183824,
+      "run_id": "SITE-CODEX-DEEPSEEK-P3-R01",
+      "n_geracoes": 32,
+      "tokens_total": 923950.0,
+      "provider": "deepinfra"
+    },
+    "codex|HAIKU|P1": {
+      "custo_usd": 0.0492359,
+      "run_id": "SITE-CODEX-HAIKU-P1-R01",
+      "n_geracoes": 16,
+      "tokens_total": 390707.0,
+      "provider": "anthropic"
+    },
+    "codex|HAIKU|P2": {
+      "custo_usd": 0.0480304,
+      "run_id": "SITE-CODEX-HAIKU-P2-R01",
+      "n_geracoes": 11,
+      "tokens_total": 311948.0,
+      "provider": "anthropic"
+    },
+    "codex|HAIKU|P3": {
+      "custo_usd": 0.0586087,
+      "run_id": "SITE-CODEX-HAIKU-P3-R01",
+      "n_geracoes": 19,
+      "tokens_total": 447355.0,
+      "provider": "anthropic"
+    },
+    "codex|LUNA|P1": {
+      "custo_usd": 0.014229045,
+      "run_id": "SITE-CODEX-LUNA-P1-R01",
+      "n_geracoes": 8,
+      "tokens_total": 136549.0,
+      "provider": "openai"
+    },
+    "codex|LUNA|P2": {
+      "custo_usd": 0.01798572,
+      "run_id": "SITE-CODEX-LUNA-P2-R01",
+      "n_geracoes": 8,
+      "tokens_total": 155413.0,
+      "provider": "openai"
+    },
+    "codex|LUNA|P3": {
+      "custo_usd": 0.01136184,
+      "run_id": "SITE-CODEX-LUNA-P3-R01",
+      "n_geracoes": 7,
+      "tokens_total": 110343.0,
+      "provider": "openai"
+    },
+    "opencode|DEEPSEEK|P1": {
+      "custo_usd": 0.00680914,
+      "run_id": "SITE-OPENCODE-DEEPSEEK-P1-R01",
+      "n_geracoes": 14,
+      "tokens_total": 204173.0,
+      "provider": "deepinfra"
+    },
+    "opencode|DEEPSEEK|P2": {
+      "custo_usd": 0.007666221,
+      "run_id": "SITE-OPENCODE-DEEPSEEK-P2-R01",
+      "n_geracoes": 14,
+      "tokens_total": 222879.0,
+      "provider": "deepinfra"
+    },
+    "opencode|DEEPSEEK|P3": {
+      "custo_usd": 0.012805393,
+      "run_id": "SITE-OPENCODE-DEEPSEEK-P3-R01",
+      "n_geracoes": 24,
+      "tokens_total": 490599.0,
+      "provider": "deepinfra"
+    },
+    "opencode|HAIKU|P1": {
+      "custo_usd": 0.017044075,
+      "run_id": "SITE-OPENCODE-HAIKU-P1-R01",
+      "n_geracoes": 16,
+      "tokens_total": 319798.0,
+      "provider": "anthropic"
+    },
+    "opencode|HAIKU|P2": {
+      "custo_usd": 0.01311727,
+      "run_id": "SITE-OPENCODE-HAIKU-P2-R01",
+      "n_geracoes": 12,
+      "tokens_total": 209312.0,
+      "provider": "anthropic"
+    },
+    "opencode|HAIKU|P3": {
+      "custo_usd": 0.01902602,
+      "run_id": "SITE-OPENCODE-HAIKU-P3-R01",
+      "n_geracoes": 12,
+      "tokens_total": 233110.0,
+      "provider": "anthropic"
+    },
+    "opencode|LUNA|P1": {
+      "custo_usd": 0.00926955,
+      "run_id": "SITE-OPENCODE-LUNA-P1-R01",
+      "n_geracoes": 17,
+      "tokens_total": 188650.0,
+      "provider": "openai"
+    },
+    "opencode|LUNA|P2": {
+      "custo_usd": 0.01021937,
+      "run_id": "SITE-OPENCODE-LUNA-P2-R01",
+      "n_geracoes": 21,
+      "tokens_total": 260730.0,
+      "provider": "openai"
+    },
+    "opencode|LUNA|P3": {
+      "custo_usd": 0.014812115,
+      "run_id": "SITE-OPENCODE-LUNA-P3-R01",
+      "n_geracoes": 24,
+      "tokens_total": 376128.0,
+      "provider": "openai"
+    }
+  },
+  "combinacoes": {
+    "DEEPSEEK|P1": {
+      "n_harnesses": 3,
+      "soma_tres_harnesses_usd": 0.036069863,
+      "media_por_run_usd": 0.012023287667,
+      "por_harness": {
+        "claude-code": 0.01716333,
+        "codex": 0.012097393,
+        "opencode": 0.00680914
+      }
+    },
+    "DEEPSEEK|P2": {
+      "n_harnesses": 3,
+      "soma_tres_harnesses_usd": 0.036911989,
+      "media_por_run_usd": 0.012303996333,
+      "por_harness": {
+        "claude-code": 0.013814525,
+        "codex": 0.015431243,
+        "opencode": 0.007666221
+      }
+    },
+    "DEEPSEEK|P3": {
+      "n_harnesses": 3,
+      "soma_tres_harnesses_usd": 0.045014263,
+      "media_por_run_usd": 0.015004754333,
+      "por_harness": {
+        "claude-code": 0.01037063,
+        "codex": 0.02183824,
+        "opencode": 0.012805393
+      }
+    },
+    "HAIKU|P1": {
+      "n_harnesses": 3,
+      "soma_tres_harnesses_usd": 0.110793975,
+      "media_por_run_usd": 0.036931325,
+      "por_harness": {
+        "claude-code": 0.044514,
+        "codex": 0.0492359,
+        "opencode": 0.017044075
+      }
+    },
+    "HAIKU|P2": {
+      "n_harnesses": 3,
+      "soma_tres_harnesses_usd": 0.11310217,
+      "media_por_run_usd": 0.037700723333,
+      "por_harness": {
+        "claude-code": 0.0519545,
+        "codex": 0.0480304,
+        "opencode": 0.01311727
+      }
+    },
+    "HAIKU|P3": {
+      "n_harnesses": 3,
+      "soma_tres_harnesses_usd": 0.13775782,
+      "media_por_run_usd": 0.045919273333,
+      "por_harness": {
+        "claude-code": 0.0601231,
+        "codex": 0.0586087,
+        "opencode": 0.01902602
+      }
+    },
+    "LUNA|P1": {
+      "n_harnesses": 3,
+      "soma_tres_harnesses_usd": 0.03328297,
+      "media_por_run_usd": 0.011094323333,
+      "por_harness": {
+        "claude-code": 0.009784375,
+        "codex": 0.014229045,
+        "opencode": 0.00926955
+      }
+    },
+    "LUNA|P2": {
+      "n_harnesses": 3,
+      "soma_tres_harnesses_usd": 0.037582085,
+      "media_por_run_usd": 0.012527361667,
+      "por_harness": {
+        "claude-code": 0.009376995,
+        "codex": 0.01798572,
+        "opencode": 0.01021937
+      }
+    },
+    "LUNA|P3": {
+      "n_harnesses": 3,
+      "soma_tres_harnesses_usd": 0.05324066,
+      "media_por_run_usd": 0.017746886667,
+      "por_harness": {
+        "claude-code": 0.027066705,
+        "codex": 0.01136184,
+        "opencode": 0.014812115
+      }
+    }
+  },
+  "combinacao_mais_barata": {
+    "modelo": "LUNA",
+    "modelo_rota": "gpt-6-luna",
+    "prompt": "P1",
+    "soma_tres_harnesses_usd": 0.03328297,
+    "media_por_run_usd": 0.011094323333,
+    "por_harness": {
+      "claude-code": 0.009784375,
+      "codex": 0.014229045,
+      "opencode": 0.00926955
+    },
+    "criterio": "menor soma oficial observada nas três células de harness do site, com modelo e prompt fixos"
+  },
+  "runs": {
+    "SITE-CLAUDE-DEEPSEEK-P1-R01": {
+      "cenario": "site",
+      "harness": "claude-code",
+      "modelo": "DEEPSEEK",
+      "prompt": "P1",
+      "provider": "deepinfra",
+      "custo_usd": 0.01716333,
+      "n_geracoes": 36,
+      "tokens_total": 714865.0,
+      "custo_9router_usd": 0.042294
+    },
+    "SITE-CLAUDE-DEEPSEEK-P2-R01": {
+      "cenario": "site",
+      "harness": "claude-code",
+      "modelo": "DEEPSEEK",
+      "prompt": "P2",
+      "provider": "deepinfra",
+      "custo_usd": 0.013814525,
+      "n_geracoes": 23,
+      "tokens_total": 315853.0,
+      "custo_9router_usd": 0.035987
+    },
+    "SITE-CLAUDE-DEEPSEEK-P3-R01": {
+      "cenario": "site",
+      "harness": "claude-code",
+      "modelo": "DEEPSEEK",
+      "prompt": "P3",
+      "provider": "deepinfra",
+      "custo_usd": 0.01037063,
+      "n_geracoes": 15,
+      "tokens_total": 193767.0,
+      "custo_9router_usd": 0.026504
+    },
+    "SITE-CLAUDE-HAIKU-P1-R01": {
+      "cenario": "site",
+      "harness": "claude-code",
+      "modelo": "HAIKU",
+      "prompt": "P1",
+      "provider": "anthropic",
+      "custo_usd": 0.044514,
+      "n_geracoes": 10,
+      "tokens_total": 253808.0,
+      "custo_9router_usd": 0.044514
+    },
+    "SITE-CLAUDE-HAIKU-P2-R01": {
+      "cenario": "site",
+      "harness": "claude-code",
+      "modelo": "HAIKU",
+      "prompt": "P2",
+      "provider": "anthropic",
+      "custo_usd": 0.0519545,
+      "n_geracoes": 13,
+      "tokens_total": 329353.0,
+      "custo_9router_usd": 0.051955
+    },
+    "SITE-CLAUDE-HAIKU-P3-R01": {
+      "cenario": "site",
+      "harness": "claude-code",
+      "modelo": "HAIKU",
+      "prompt": "P3",
+      "provider": "anthropic",
+      "custo_usd": 0.0601231,
+      "n_geracoes": 12,
+      "tokens_total": 347431.0,
+      "custo_9router_usd": 0.060123
+    },
+    "SITE-CLAUDE-LUNA-P1-R01": {
+      "cenario": "site",
+      "harness": "claude-code",
+      "modelo": "LUNA",
+      "prompt": "P1",
+      "provider": "openai",
+      "custo_usd": 0.009784375,
+      "n_geracoes": 13,
+      "tokens_total": 171326.0,
+      "custo_9router_usd": 0.009426
+    },
+    "SITE-CLAUDE-LUNA-P2-R01": {
+      "cenario": "site",
+      "harness": "claude-code",
+      "modelo": "LUNA",
+      "prompt": "P2",
+      "provider": "openai",
+      "custo_usd": 0.009376995,
+      "n_geracoes": 9,
+      "tokens_total": 108005.0,
+      "custo_9router_usd": 0.008981
+    },
+    "SITE-CLAUDE-LUNA-P3-R01": {
+      "cenario": "site",
+      "harness": "claude-code",
+      "modelo": "LUNA",
+      "prompt": "P3",
+      "provider": "openai",
+      "custo_usd": 0.027066705,
+      "n_geracoes": 13,
+      "tokens_total": 205207.0,
+      "custo_9router_usd": 0.026555
+    },
+    "SITE-CODEX-DEEPSEEK-P1-R01": {
+      "cenario": "site",
+      "harness": "codex",
+      "modelo": "DEEPSEEK",
+      "prompt": "P1",
+      "provider": "deepinfra",
+      "custo_usd": 0.012097393,
+      "n_geracoes": 17,
+      "tokens_total": 347228.0,
+      "custo_9router_usd": 0.032448
+    },
+    "SITE-CODEX-DEEPSEEK-P2-R01": {
+      "cenario": "site",
+      "harness": "codex",
+      "modelo": "DEEPSEEK",
+      "prompt": "P2",
+      "provider": "deepinfra",
+      "custo_usd": 0.015431243,
+      "n_geracoes": 31,
+      "tokens_total": 772539.0,
+      "custo_9router_usd": 0.046234
+    },
+    "SITE-CODEX-DEEPSEEK-P3-R01": {
+      "cenario": "site",
+      "harness": "codex",
+      "modelo": "DEEPSEEK",
+      "prompt": "P3",
+      "provider": "deepinfra",
+      "custo_usd": 0.02183824,
+      "n_geracoes": 32,
+      "tokens_total": 923950.0,
+      "custo_9router_usd": 0.070666
+    },
+    "SITE-CODEX-HAIKU-P1-R01": {
+      "cenario": "site",
+      "harness": "codex",
+      "modelo": "HAIKU",
+      "prompt": "P1",
+      "provider": "anthropic",
+      "custo_usd": 0.0492359,
+      "n_geracoes": 16,
+      "tokens_total": 390707.0,
+      "custo_9router_usd": 0.051526
+    },
+    "SITE-CODEX-HAIKU-P2-R01": {
+      "cenario": "site",
+      "harness": "codex",
+      "modelo": "HAIKU",
+      "prompt": "P2",
+      "provider": "anthropic",
+      "custo_usd": 0.0480304,
+      "n_geracoes": 11,
+      "tokens_total": 311948.0,
+      "custo_9router_usd": 0.057413
+    },
+    "SITE-CODEX-HAIKU-P3-R01": {
+      "cenario": "site",
+      "harness": "codex",
+      "modelo": "HAIKU",
+      "prompt": "P3",
+      "provider": "anthropic",
+      "custo_usd": 0.0586087,
+      "n_geracoes": 19,
+      "tokens_total": 447355.0,
+      "custo_9router_usd": 0.062046
+    },
+    "SITE-CODEX-LUNA-P1-R01": {
+      "cenario": "site",
+      "harness": "codex",
+      "modelo": "LUNA",
+      "prompt": "P1",
+      "provider": "openai",
+      "custo_usd": 0.014229045,
+      "n_geracoes": 8,
+      "tokens_total": 136549.0,
+      "custo_9router_usd": 0.014412
+    },
+    "SITE-CODEX-LUNA-P2-R01": {
+      "cenario": "site",
+      "harness": "codex",
+      "modelo": "LUNA",
+      "prompt": "P2",
+      "provider": "openai",
+      "custo_usd": 0.01798572,
+      "n_geracoes": 8,
+      "tokens_total": 155413.0,
+      "custo_9router_usd": 0.017885
+    },
+    "SITE-CODEX-LUNA-P3-R01": {
+      "cenario": "site",
+      "harness": "codex",
+      "modelo": "LUNA",
+      "prompt": "P3",
+      "provider": "openai",
+      "custo_usd": 0.01136184,
+      "n_geracoes": 7,
+      "tokens_total": 110343.0,
+      "custo_9router_usd": 0.011227
+    },
+    "SITE-OPENCODE-DEEPSEEK-P1-R01": {
+      "cenario": "site",
+      "harness": "opencode",
+      "modelo": "DEEPSEEK",
+      "prompt": "P1",
+      "provider": "deepinfra",
+      "custo_usd": 0.00680914,
+      "n_geracoes": 14,
+      "tokens_total": 204173.0,
+      "custo_9router_usd": 0.026159
+    },
+    "SITE-OPENCODE-DEEPSEEK-P2-R01": {
+      "cenario": "site",
+      "harness": "opencode",
+      "modelo": "DEEPSEEK",
+      "prompt": "P2",
+      "provider": "deepinfra",
+      "custo_usd": 0.007666221,
+      "n_geracoes": 14,
+      "tokens_total": 222879.0,
+      "custo_9router_usd": 0.03499
+    },
+    "SITE-OPENCODE-DEEPSEEK-P3-R01": {
+      "cenario": "site",
+      "harness": "opencode",
+      "modelo": "DEEPSEEK",
+      "prompt": "P3",
+      "provider": "deepinfra",
+      "custo_usd": 0.012805393,
+      "n_geracoes": 24,
+      "tokens_total": 490599.0,
+      "custo_9router_usd": 0.058003
+    },
+    "SITE-OPENCODE-HAIKU-P1-R01": {
+      "cenario": "site",
+      "harness": "opencode",
+      "modelo": "HAIKU",
+      "prompt": "P1",
+      "provider": "anthropic",
+      "custo_usd": 0.017044075,
+      "n_geracoes": 16,
+      "tokens_total": 319798.0,
+      "custo_9router_usd": 0.018745
+    },
+    "SITE-OPENCODE-HAIKU-P2-R01": {
+      "cenario": "site",
+      "harness": "opencode",
+      "modelo": "HAIKU",
+      "prompt": "P2",
+      "provider": "anthropic",
+      "custo_usd": 0.01311727,
+      "n_geracoes": 12,
+      "tokens_total": 209312.0,
+      "custo_9router_usd": 0.013999
+    },
+    "SITE-OPENCODE-HAIKU-P3-R01": {
+      "cenario": "site",
+      "harness": "opencode",
+      "modelo": "HAIKU",
+      "prompt": "P3",
+      "provider": "anthropic",
+      "custo_usd": 0.01902602,
+      "n_geracoes": 12,
+      "tokens_total": 233110.0,
+      "custo_9router_usd": 0.025234
+    },
+    "SITE-OPENCODE-LUNA-P1-R01": {
+      "cenario": "site",
+      "harness": "opencode",
+      "modelo": "LUNA",
+      "prompt": "P1",
+      "provider": "openai",
+      "custo_usd": 0.00926955,
+      "n_geracoes": 17,
+      "tokens_total": 188650.0,
+      "custo_9router_usd": 0.01455
+    },
+    "SITE-OPENCODE-LUNA-P2-R01": {
+      "cenario": "site",
+      "harness": "opencode",
+      "modelo": "LUNA",
+      "prompt": "P2",
+      "provider": "openai",
+      "custo_usd": 0.01021937,
+      "n_geracoes": 21,
+      "tokens_total": 260730.0,
+      "custo_9router_usd": 0.016309
+    },
+    "SITE-OPENCODE-LUNA-P3-R01": {
+      "cenario": "site",
+      "harness": "opencode",
+      "modelo": "LUNA",
+      "prompt": "P3",
+      "provider": "openai",
+      "custo_usd": 0.014812115,
+      "n_geracoes": 24,
+      "tokens_total": 376128.0,
+      "custo_9router_usd": 0.021536
+    }
+  }
+}

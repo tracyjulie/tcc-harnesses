@@ -1,0 +1,12 @@
+diff --git a/app.js b/app.js
+index a9d4d65..024fcfa 100644
+--- a/app.js
++++ b/app.js
+@@ -233,6 +233,7 @@ function iniciarFormulario() {
+ }
+ 
+ function iniciar() {
++  localStorage.removeItem(CHAVE_INSCRICOES);
+   iniciarFiltro();
+   iniciarSeletorDePalestras();
+   iniciarFormulario();

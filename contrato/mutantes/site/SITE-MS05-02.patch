@@ -1,0 +1,13 @@
+diff --git a/app.js b/app.js
+index a9d4d65..c0af64c 100644
+--- a/app.js
++++ b/app.js
+@@ -109,7 +109,7 @@ function criarCartaoPalestrante(palestrante) {
+ 
+ function renderizarPalestrantes() {
+   const alvo = $("#lista-palestrantes");
+-  alvo.replaceChildren(...PALESTRANTES.map(criarCartaoPalestrante));
++  alvo.replaceChildren(...PALESTRANTES.slice(0, 2).map(criarCartaoPalestrante));
+ }
+ 
+ function lerInscricoes() {

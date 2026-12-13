@@ -1,0 +1,16 @@
+diff --git a/app.js b/app.js
+index a9d4d65..3810e41 100644
+--- a/app.js
++++ b/app.js
+@@ -60,11 +60,6 @@ const PALESTRANTES = [
+     area: "Segurança da Informação",
+     bio: "Especialista em segurança de aplicações e resposta a incidentes.",
+   },
+-  {
+-    nome: "Carla Nogueira",
+-    area: "Desenvolvimento Web",
+-    bio: "Engenheira de front-end focada em acessibilidade e desempenho.",
+-  },
+ ];
+ 
+ const CHAVE_INSCRICOES = "tecnoif-inscricoes-2026";

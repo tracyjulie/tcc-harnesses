@@ -1,0 +1,14 @@
+diff --git a/estilos.css b/estilos.css
+index da94f20..1945298 100644
+--- a/estilos.css
++++ b/estilos.css
+@@ -232,3 +232,9 @@ button:hover {
+     padding: 0.3rem 0;
+   }
+ }
++
++@media (max-width: 400px) {
++  .palestra:nth-child(2) {
++    margin-top: -160px;
++  }
++}

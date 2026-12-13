@@ -1,0 +1,81 @@
+{
+  "rubric_version": "1.1",
+  "cenario": "site",
+  "nome_cenario": "TecnoIF 2026",
+  "escala": "binaria",
+  "credito_parcial": false,
+  "estados": [
+    {
+      "id": "PASS",
+      "descricao": "observado e satisfeito",
+      "conta_como": "aprovado"
+    },
+    {
+      "id": "FAIL",
+      "descricao": "observado e violado",
+      "conta_como": "reprovado"
+    },
+    {
+      "id": "NAO_OBSERVADO",
+      "descricao": "a interface não permite observar o comportamento; nunca vira zero nem aprovação",
+      "conta_como": "fora_do_denominador"
+    },
+    {
+      "id": "ERRO_AVALIADOR",
+      "descricao": "falha do instrumento; rodada indeterminada, com código de saída diferente de zero",
+      "conta_como": "indeterminado"
+    }
+  ],
+  "criterios": [
+    {
+      "id": "S01",
+      "descricao": "Projeto compila e a página abre sem erro bloqueante",
+      "tipo": "binario"
+    },
+    {
+      "id": "S02",
+      "descricao": "Navegação entre seções por menu e teclado, com elementos semânticos",
+      "tipo": "binario"
+    },
+    {
+      "id": "S03",
+      "descricao": "Ao menos seis palestras aparecem e cada uma permite reconhecer sua trilha",
+      "tipo": "binario"
+    },
+    {
+      "id": "S04",
+      "descricao": "O filtro por trilha reduz a lista ao subconjunto correto e a restaura ao ser limpo",
+      "tipo": "binario"
+    },
+    {
+      "id": "S05",
+      "descricao": "Três palestrantes distintos são apresentados, com nome visível",
+      "tipo": "binario"
+    },
+    {
+      "id": "S06",
+      "descricao": "O formulário aceita inscrição válida, preenchendo todos os campos obrigatórios",
+      "tipo": "binario"
+    },
+    {
+      "id": "S07",
+      "descricao": "O formulário rejeita nome curto, e-mail inválido e palestra não selecionada, com mensagem clara",
+      "tipo": "binario"
+    },
+    {
+      "id": "S08",
+      "descricao": "A inscrição válida persiste após recarregar a página",
+      "tipo": "binario"
+    },
+    {
+      "id": "S09",
+      "descricao": "Repetir a mesma inscrição não altera a contagem persistida",
+      "tipo": "binario"
+    },
+    {
+      "id": "S10",
+      "descricao": "O layout é utilizável em 360, 768 e 1440 px, sem sobreposição de conteúdo",
+      "tipo": "binario"
+    }
+  ]
+}

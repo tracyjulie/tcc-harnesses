@@ -1,0 +1,12 @@
+diff --git a/estilos.css b/estilos.css
+index da94f20..7f3d411 100644
+--- a/estilos.css
++++ b/estilos.css
+@@ -7,7 +7,6 @@
+ }
+ 
+ * {
+-  box-sizing: border-box;
+ }
+ 
+ html,

@@ -1,0 +1,91 @@
+{
+  "host": "172.18.0.1",
+  "porta": 20128,
+  "base_url": "http://172.18.0.1:20128/v1",
+  "fonte_custo": "openrouter",
+  "versao": "0.5.95",
+  "versao_usada_na_coleta": "0.5.95",
+  "versao_comando": "node -p \"require('/usr/lib/node_modules/9router/package.json').version\"",
+  "versao_confirmada_em": "2026-12-12T20:37:49Z",
+  "versao_confirmada_no_host": "<host-de-coleta>",
+  "versao_fonte": "npm ls -g 9router --depth=0",
+  "versao_nota": "A versao 0.5.95 e a usada na coleta do cenario 1; a leitura de 2026-12-12 confirmou o mesmo valor.",
+  "instalacao": {
+    "path": "/usr/lib/node_modules/9router",
+    "tipo": "pacote npm global",
+    "usuario": "root",
+    "config_dir": "~/.9router",
+    "listar": "npm ls -g 9router --depth=0",
+    "nota": "O codigo do 9router nao e alterado. O hook e carregado por NODE_OPTIONS no processo do servidor."
+  },
+  "servico": {
+    "tipo": "systemd de usuario",
+    "unidade": "~/.config/systemd/user/9router.service",
+    "ativo": true,
+    "exec_start": "/usr/bin/tmux new-session -d -s 9router '/usr/bin/9router -H 0.0.0.0 -p 20128 -n --skip-update -l'",
+    "descricao_desatualizada": "A descricao da unidade diz 127.0.0.1:20128, mas o ExecStart usa -H 0.0.0.0 -p 20128.",
+    "status": "systemctl --user status 9router.service",
+    "restart": "systemctl --user restart 9router.service",
+    "daemon_reload": "systemctl --user daemon-reload",
+    "backup": "cp -p ~/.config/systemd/user/9router.service ~/.9router/backups/9router.service.$(date -u +%Y%m%dT%H%M%SZ)"
+  },
+  "bind": {
+    "endereco_usado_na_coleta": "0.0.0.0:20128",
+    "confirmado_em": "2026-12-12T20:37:49Z",
+    "processo_observado": "next-server (v1...)",
+    "processo_nota": "Nome do processo observado em ss em 2026-12-12. O PID e efemero e nao e registrado; a identidade reproduzivel e o bind 0.0.0.0:20128.",
+    "gateway_container": "172.18.0.1",
+    "motivo": "O 9router precisa escutar em 0.0.0.0:20128 ou em 172.18.0.1:20128. Se escutar apenas em 127.0.0.1:20128, o container da rede interna nao alcanca o gateway.",
+    "verificacao": "ss -ltnp | grep ':20128'",
+    "firewall": "A entrada na interface da bridge Docker para a porta 20128/tcp precisa ser permitida. A leitura de iptables e ufw exige sudo."
+  },
+  "hook": {
+    "arquivo_repo": "coleta/hooks/tcc-genid-capture.cjs",
+    "instalado_em": "~/.9router/hooks/tcc-genid-capture.cjs",
+    "node_options": "--require /home/<usuario>/.9router/hooks/tcc-genid-capture.cjs",
+    "dir_saida": "~/.9router/observabilidade",
+    "arquivo_saida": "~/.9router/observabilidade/genids.jsonl",
+    "sha256": "558795797fb98ef149b1600811f4eadd8adf078af65d06340fffb68a4ca12b81",
+    "sha256_instalado": "558795797fb98ef149b1600811f4eadd8adf078af65d06340fffb68a4ca12b81",
+    "hash_confere_com_repo": true,
+    "confirmado_em": "2026-12-12T20:37:49Z",
+    "leitura": "O hook grava apenas timestamp, endpoint e gen_id. O valor oficial vem de GET /generation?id=<gen-...>."
+  },
+  "rede": {
+    "nome": "rede-experimento",
+    "arquivo": "protocolo/rede.json",
+    "interna": true,
+    "usada_na_coleta": true,
+    "confirmada_no_host": true,
+    "confirmada_em": "2026-12-12T20:37:49Z",
+    "network_id": "0f6c202d837e",
+    "network_id_observado": true,
+    "network_id_nota": "ID local observado; nao e reproduzivel. A nota da rede esta em protocolo/rede.json.",
+    "subnet": "172.18.0.0/16",
+    "gateway": "172.18.0.1",
+    "preparo": "host"
+  },
+  "alcance": {
+    "caminho": "container -> bridge rede-experimento -> gateway 172.18.0.1 -> host:20128 -> 9router",
+    "requisitos": [
+      "A rede rede-experimento existe com Internal=true.",
+      "O 9router escuta em 0.0.0.0:20128 ou em 172.18.0.1:20128.",
+      "O firewall do host aceita a porta 20128/tcp na interface da bridge.",
+      "O container nao tem saida externa; o gateway do host continua alcancavel."
+    ],
+    "verificacao_usada_na_coleta": "De dentro de rede-experimento, http://172.18.0.1:20128/v1/models devolveu 401 e registry.npmjs.org nao resolveu, com curl devolvendo 000. Teste confirmado em 2026-12-12.",
+    "pre_voo": "coleta/preflight.py, item_rede: docker network inspect e curl de dentro do container para /v1/models e para registry.npmjs.org."
+  },
+  "firewall": {
+    "leitura": "iptables -S e ufw status verbose exigem sudo; a leitura nao interativa falhou com 'interactive authentication is required'.",
+    "teste_funcional": "O teste de dentro do container passou: rota=401 e net=000."
+  },
+  "comandos": {
+    "versionar": "node -p \"require('/usr/lib/node_modules/9router/package.json').version\"; npm ls -g 9router --depth=0",
+    "inspecionar_rede": "docker network inspect rede-experimento --format '{{.Name}} internal={{.Internal}} subnet={{range .IPAM.Config}}{{.Subnet}} gateway={{.Gateway}}{{end}}'",
+    "testar_do_container": "docker run --rm --network rede-experimento tcc-harness:v1 /bin/sh -lc 'curl -sS -m 5 -o /dev/null -w \"rota=%{http_code}\\n\" http://172.18.0.1:20128/v1/models; curl -sS -m 5 -o /dev/null -w \"net=%{http_code}\\n\" https://registry.npmjs.org/ || true'",
+    "testar_bind": "ss -ltnp | grep ':20128'",
+    "ver_firewall": "sudo iptables -S; sudo ufw status verbose"
+  },
+  "nota": "Configuracao sem segredo. O harness roda na rede interna rede-experimento e alcanca o 9router no gateway 172.18.0.1:20128. O preparo usa a rede host, com saida e sem chaves. O custo oficial vem do generation_id capturado pelo hook do 9router e de GET /generation; a tabela usageHistory e apenas estimativa. As chaves ficam em ~/.tcc-segredos e entram no container apenas por nome de variavel."
+}

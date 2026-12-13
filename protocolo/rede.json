@@ -1,0 +1,42 @@
+{
+  "nome": "rede-experimento",
+  "driver": "bridge",
+  "internal": true,
+  "subnet": "172.18.0.0/16",
+  "gateway": "172.18.0.1",
+  "network_id": "0f6c202d837e",
+  "network_id_observado": true,
+  "network_id_nota": "ID local atribuido pelo Docker na criacao da rede em 2026-12-12; nao e reproduzivel. A identidade reproduzivel da rede e o nome, a subnet e o gateway.",
+  "usada_na_coleta": true,
+  "confirmada_no_host": true,
+  "confirmada_em": "2026-12-12T20:37:49Z",
+  "host_confirmacao": "<host-de-coleta>",
+  "saida_confirmada": "rede-experimento internal=true subnet=172.18.0.0/16 gateway=172.18.0.1",
+  "nota_confirmacao": "A rede rede-experimento e a usada na coleta do cenario 1. A inspecao de 2026-12-12 confirmou os mesmos valores.",
+  "origem": "Confirmado por docker network inspect no host <host-de-coleta> em 2026-12-12. O gateway 172.18.0.1 e a subnet 172.18.0.0/16 conferem com o registro do plano e com a rede usada na coleta.",
+  "criacao": {
+    "comando": "docker network create --driver bridge --internal --subnet 172.18.0.0/16 --gateway 172.18.0.1 rede-experimento",
+    "comando_curto": "docker network create --driver bridge --internal rede-experimento",
+    "regra": "O comando curto deixa a subnet a cargo do Docker e nao garante 172.18.0.1. Para reproduzir o gateway, usar subnet e gateway explicitos.",
+    "idempotencia": "Antes de criar, conferir com docker network inspect rede-experimento. Se a rede existir com Internal=true e a subnet/gateway esperados, nao recriar."
+  },
+  "inspecao": {
+    "comando": "docker network inspect rede-experimento --format '{{.Name}} internal={{.Internal}} subnet={{range .IPAM.Config}}{{.Subnet}} gateway={{range .IPAM.Config}}{{.Gateway}}{{end}}'",
+    "saida_esperada": "rede-experimento internal=true subnet=172.18.0.0/16 gateway=172.18.0.1",
+    "json": "docker network inspect rede-experimento"
+  },
+  "verificacao": {
+    "roteador": "docker run --rm --network rede-experimento tcc-harness:v1 /bin/sh -lc 'curl -sS -m 5 -o /dev/null -w \"rota=%{http_code}\\n\" http://172.18.0.1:20128/v1/models'",
+    "internet": "docker run --rm --network rede-experimento tcc-harness:v1 /bin/sh -lc 'curl -sS -m 5 -o /dev/null -w \"net=%{http_code}\\n\" https://registry.npmjs.org/ || true'",
+    "resultado_esperado": "rota=401 ou rota=200; net=000",
+    "resultado_confirmado": "rota=401; net=000",
+    "confirmado_em": "2026-12-12T20:37:49Z",
+    "pre_voo": "coleta/preflight.py, item_rede"
+  },
+  "preparo": {
+    "rede": "host",
+    "motivo": "O preparo precisa de saida para npm ci e nao recebe chave.",
+    "comando": "docker run --rm --init --label tcc-harnesses --name <run_id>-prep --security-opt no-new-privileges --network host --cpus 2 --memory 4g --pids-limit 512 --user <uid>:<gid> -v <snapshot>:/workspace -v <run_dir>/home:/tmp/tcc-home -v <run_dir>/tcc:/run/tcc:ro -w /workspace -e HOME=/tmp/tcc-home tcc-harness:v1 /bin/sh -lc 'node --version; npm --version; npm ci --no-audit --no-fund'"
+  },
+  "nota": "A rede interna bloqueia a saida externa do harness, mas o gateway do host continua alcancavel. O 9router precisa escutar em 0.0.0.0:20128 ou em 172.18.0.1:20128 e o firewall do host precisa permitir 20128/tcp na interface da bridge. Rodada com rede divergente e recusada pelo pre-voo antes do harness."
+}

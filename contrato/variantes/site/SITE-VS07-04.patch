@@ -1,0 +1,17 @@
+diff --git a/app.js b/app.js
+index a9d4d65..4f6d2eb 100644
+--- a/app.js
++++ b/app.js
+@@ -144,8 +144,10 @@ function renderizarInscricoes() {
+ function mostrarErro(texto) {
+   const erro = $("#erro-form");
+   const sucesso = $("#sucesso");
+-  erro.textContent = texto;
+-  erro.hidden = false;
++  setTimeout(() => {
++    erro.textContent = texto;
++    erro.hidden = false;
++  }, 600);
+   sucesso.textContent = "";
+   sucesso.hidden = true;
+ }

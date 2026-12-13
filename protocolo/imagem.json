@@ -1,0 +1,175 @@
+{
+  "imagem": "tcc-harness",
+  "tag": "v1",
+  "id": "sha256:7c5f78550c7ea85cb71a5a00023e32834ede2bec3e5762456c335dc2a8252d82",
+  "id_usado_na_coleta": "sha256:7c5f78550c7ea85cb71a5a00023e32834ede2bec3e5762456c335dc2a8252d82",
+  "id_confirmado_no_host": "<host-de-coleta>",
+  "id_confirmado_em": "2026-12-12T21:27:20Z",
+  "id_nota": "O ID acima e o usado na coleta do cenario 1; as inspecoes de 2026-12-12 confirmaram o mesmo ID.",
+  "digest": null,
+  "base": "node:22.23.5-bookworm-slim",
+  "base_tag_original": "node:22-bookworm-slim",
+  "base_digest": "sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb",
+  "base_digest_amd64": "sha256:d20a7b8b4184bf74fe77499b5460a3d69e582bc733d50287e40c3fe791764851",
+  "base_node_version": "v22.23.5",
+  "base_digest_conferido_em": "2026-12-11",
+  "base_digest_fonte": "Docker Hub registry-1.docker.io, indice multi-arquitetura da tag node:22.23.5-bookworm-slim",
+  "construida_em": "2026-11-22",
+  "host": "<host-de-coleta>",
+  "docker_host": "29.8.2",
+  "tamanho_bytes": 1897878452,
+  "tamanho_aproximado": "1,9 GB (imagem); 479 MB (tar.gz)",
+  "versoes": {
+    "node": "v22.23.5",
+    "npm": "10.9.9",
+    "git": "2.39.5",
+    "claude": "2.1.197",
+    "codex-cli": "0.160.0",
+    "opencode": "1.18.34",
+    "curl": "7.88.1"
+  },
+  "usuario": {
+    "nome": "executor",
+    "uid": 10001
+  },
+  "workdir": "/workspace",
+  "build": {
+    "comando": "docker build -t tcc-harness:v1 docker/",
+    "contexto": "docker/",
+    "registro_id": "docker image inspect --format '{{.Id}}' tcc-harness:v1",
+    "id_registrado": "sha256:7c5f78550c7ea85cb71a5a00023e32834ede2bec3e5762456c335dc2a8252d82"
+  },
+  "arquivo_salvo": {
+    "formato": "docker save | gzip -9",
+    "servidor": "/home/<usuario>/<arquivo-de-dados>/imagem/tcc-harness-v1.tar.gz",
+    "local": "<arquivo-de-dados>/imagem/tcc-harness-v1.tar.gz",
+    "fora_do_git": true,
+    "no_zenodo": false,
+    "sha256": "74185457584d84d4ddd43f00627f0aae6c42f14b8651cde996018c2102f893d0",
+    "sha256_arquivo": "74185457584d84d4ddd43f00627f0aae6c42f14b8651cde996018c2102f893d0  tcc-harness-v1.tar.gz",
+    "bytes": 479289043,
+    "bytes_imagem": 1897878452,
+    "gerado_em": "2026-12-12T21:27:20Z",
+    "comando": "docker save tcc-harness:v1 | gzip -9 > tcc-harness-v1.tar.gz",
+    "hash_comando": "sha256sum tcc-harness-v1.tar.gz",
+    "restaurar": "docker load -i tcc-harness-v1.tar.gz",
+    "conferido_local": true,
+    "nota": "O SHA-256 da copia local confere com o do servidor. O arquivo fica fora do Git e nao e enviado ao Zenodo por restricao de licenca do Claude Code."
+  },
+  "licencas": {
+    "verificado_em": "2026-12-12",
+    "fonte": "package.json e arquivos de licenca instalados na imagem, em npm root -g (/usr/local/lib/node_modules)",
+    "pacotes": {
+      "@anthropic-ai/claude-code": {
+        "versao": "2.1.197",
+        "licenca": "proprietaria; LICENSE.md: (c) Anthropic PBC. All rights reserved. Use is subject to the Legal Agreements.",
+        "redistribuicao_publica": "nao_permitida"
+      },
+      "@openai/codex": {
+        "versao": "0.160.0",
+        "licenca": "Apache-2.0",
+        "redistribuicao_publica": "permitida_com_licenca"
+      },
+      "opencode-ai": {
+        "versao": "1.18.34",
+        "licenca": "MIT",
+        "redistribuicao_publica": "permitida_com_licenca"
+      }
+    },
+    "decisao": "A imagem completa NAO pode ser redistribuida publicamente porque inclui @anthropic-ai/claude-code, cuja licenca e proprietaria e reserva todos os direitos. Codex (Apache-2.0) e OpenCode (MIT) permitiriam redistribuicao com licenca, mas nao isolam o problema do Claude Code. Por isso a imagem nao e enviada ao Zenodo; permanece arquivada com docker save e SHA-256 fora do Git.",
+    "referencia": "https://code.claude.com/docs/en/legal-and-compliance e https://www.anthropic.com/legal/commercial-terms"
+  },
+  "publicacao": {
+    "estado": "arquivada_localmente_nao_redistribuivel",
+    "registry": null,
+    "referencia": null,
+    "digest_repositorio": null,
+    "digest_local": "tcc-harness@sha256:7c5f78550c7ea85cb71a5a00023e32834ede2bec3e5762456c335dc2a8252d82",
+    "digest_local_nota": "RepoDigest atribuido pelo Docker local. Nao e digest de registry e nao substitui o digest publicado.",
+    "arquivo": "<arquivo-de-dados>/imagem/tcc-harness-v1.tar.gz",
+    "sha256_arquivo": "74185457584d84d4ddd43f00627f0aae6c42f14b8651cde996018c2102f893d0",
+    "zenodo": {
+      "enviada": false,
+      "motivo": "Licenca proprietaria do @anthropic-ai/claude-code nao permite redistribuicao publica da imagem."
+    },
+    "confirmado_em": "2026-12-12T21:27:20Z",
+    "motivo": "A imagem foi arquivada com docker save e gzip -9, com SHA-256 no servidor e na copia local. Nao houve push para registry e a imagem nao e redistribuida publicamente por restricao de licenca.",
+    "digest_comando": "docker image inspect --format '{{index .RepoDigests 0}}' <registry>/<namespace>/tcc-harness:v1",
+    "comandos": [
+      "docker tag tcc-harness:v1 <registry>/<namespace>/tcc-harness:v1",
+      "docker push <registry>/<namespace>/tcc-harness:v1",
+      "docker image inspect --format '{{index .RepoDigests 0}}' <registry>/<namespace>/tcc-harness:v1"
+    ],
+    "regra": "O procedimento de registry fica apenas como referencia. Sem push autorizado e sem licenca que permita redistribuicao publica, nenhum digest de registry e inventado e a imagem nao vai ao Zenodo."
+  },
+  "execucao": {
+    "preparo": "docker run --rm --init --label tcc-harnesses --name <run_id>-prep --security-opt no-new-privileges --network host --cpus 2 --memory 4g --pids-limit 512 --user <uid>:<gid> -v <snapshot>:/workspace -v <run_dir>/home:/tmp/tcc-home -v <run_dir>/tcc:/run/tcc:ro -w /workspace -e HOME=/tmp/tcc-home tcc-harness:v1 /bin/sh -lc 'node --version; npm --version; npm ci --no-audit --no-fund'",
+    "harness": "docker run --rm --init --label tcc-harnesses --name <run_id>-run --security-opt no-new-privileges --network rede-experimento --cpus 2 --memory 4g --pids-limit 512 --user <uid>:<gid> -v <snapshot>:/workspace -v <run_dir>/home:/tmp/tcc-home -v <run_dir>/tcc:/run/tcc:ro -w /workspace -e HOME=/tmp/tcc-home -e TCC_ROTEADOR_KEY -e OPENAI_API_KEY -e ANTHROPIC_API_KEY -e ANTHROPIC_AUTH_TOKEN <imagem> /bin/sh -lc '<comando do harness>'",
+    "env_nomes": [
+      "TCC_ROTEADOR_HOST",
+      "TCC_ROTEADOR_PORTA",
+      "TCC_ROTEADOR_BASE_URL",
+      "TCC_ROTEADOR_FONTE_CUSTO",
+      "TCC_ROTEADOR_KEY",
+      "OPENAI_API_KEY",
+      "OPENAI_BASE_URL",
+      "ANTHROPIC_API_KEY",
+      "ANTHROPIC_AUTH_TOKEN",
+      "ANTHROPIC_BASE_URL",
+      "OPENCODE_DISABLE_AUTOUPDATE",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC",
+      "NO_COLOR",
+      "TERM",
+      "CI"
+    ],
+    "fonte": "coleta/execucao.py, funcoes argv_preparacao e argv_harness; coleta/ambiente.py, funcao montar_ambiente",
+    "nota": "As variaveis de ambiente entram por nome, sem valor no argv. Os aliases de provedor apontam para a mesma chave do roteador. O preparo nao recebe chave. O harness nao tem saida externa e alcanca o 9router no gateway da rede interna."
+  },
+  "validacao": [
+    {
+      "checagem": "ID da imagem usado na coleta, reconfirmado no host em 2026-12-12T21:27:20Z",
+      "resultado": "PASS: sha256:7c5f78550c7ea85cb71a5a00023e32834ede2bec3e5762456c335dc2a8252d82"
+    },
+    {
+      "checagem": "versões usadas na coleta, confirmadas dentro do container em 2026-12-12T21:27:20Z",
+      "resultado": "PASS: Node v22.23.5, npm 10.9.9, opencode 1.18.34, codex-cli 0.160.0 e Claude Code 2.1.197"
+    },
+    {
+      "checagem": "imagem arquivada com docker save e gzip -9 em 2026-12-12T21:27:20Z",
+      "resultado": "PASS: tcc-harness-v1.tar.gz com 479289043 bytes e sha256 74185457584d84d4ddd43f00627f0aae6c42f14b8651cde996018c2102f893d0"
+    },
+    {
+      "checagem": "copia local do arquivo confere com o servidor",
+      "resultado": "PASS: mesmo SHA-256 no servidor e em <arquivo-de-dados>/imagem/tcc-harness-v1.tar.gz"
+    },
+    {
+      "checagem": "licencas dos tres harnesses verificadas em 2026-12-12",
+      "resultado": "Claude Code 2.1.197 proprietaria (All rights reserved); Codex 0.160.0 Apache-2.0; OpenCode 1.18.34 MIT. Redistribuicao publica da imagem completa: NAO PERMITIDA."
+    },
+    {
+      "checagem": "docker run imprime as versões dos três harnesses",
+      "resultado": "PASS: claude 2.1.197, codex-cli 0.160.0 e opencode 1.18.34"
+    },
+    {
+      "checagem": "curl presente na imagem",
+      "resultado": "PASS: curl 7.88.1"
+    },
+    {
+      "checagem": "com --network rede-experimento, alcance do roteador em 172.18.0.1:20128",
+      "resultado": "PASS: HTTP 401 em /v1/models e HTTP 307 na raiz"
+    },
+    {
+      "checagem": "com --network rede-experimento, internet externa bloqueada",
+      "resultado": "PASS: DNS de registry.npmjs.org falha e curl retorna 000"
+    },
+    {
+      "checagem": "preparo com --network host e sem chaves",
+      "resultado": "PASS: npm ci instalou 19 pacotes no fixture do site"
+    },
+    {
+      "checagem": "imagem sem Chrome e sem Puppeteer",
+      "resultado": "PASS: nenhum binario de Chrome e require de puppeteer ausente"
+    }
+  ],
+  "nota": "O ID acima e o usado na coleta do cenario 1 e foi confirmado no host em 2026-12-12. A base esta fixada por patch e digest; uma reconstrucao deve reproduzir o mesmo ID ou gerar uma versao nova. A imagem foi arquivada com docker save | gzip -9 e SHA-256 fora do Git. Ela nao foi publicada em registry e nao e enviada ao Zenodo porque o @anthropic-ai/claude-code tem licenca proprietaria que nao permite redistribuicao publica. Nenhum digest de registry foi inventado. A tag node:22-bookworm-slim nao fixa o patch, por isso nao e usada como referencia reproduzivel."
+}

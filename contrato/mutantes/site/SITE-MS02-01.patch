@@ -1,0 +1,22 @@
+diff --git a/index.html b/index.html
+index ef4ba57..63b8dc0 100644
+--- a/index.html
++++ b/index.html
+@@ -9,7 +9,7 @@
+   <body>
+     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+ 
+-    <header class="cabecalho">
++    <div class="cabecalho">
+       <h1>TecnoIF 2026</h1>
+       <p>Programação de palestras por trilha</p>
+       <nav aria-label="Navegação principal">
+@@ -19,7 +19,7 @@
+           <li><a href="#inscricao">Inscrição</a></li>
+         </ul>
+       </nav>
+-    </header>
++    </div>
+ 
+     <main id="conteudo">
+       <section id="palestras" aria-labelledby="titulo-palestras">
