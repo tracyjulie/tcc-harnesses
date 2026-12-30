@@ -1,0 +1,247 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tcc-harnesses.local/contrato/esquema.json",
+  "title": "test-results",
+  "description": "Contrato de saida dos avaliadores. Cada rodada traz metadados de versao e exatamente dez criterios com um dos quatro estados. O esquema do summary (20 campos) fica em $defs.summary.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "run_id",
+    "evaluator_version",
+    "rubric_version",
+    "criterios"
+  ],
+  "properties": {
+    "run_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Z0-9][A-Z0-9.-]*-R[123]$",
+      "description": "Identificador da rodada avaliada; igual ao run_id do summary e do manifest."
+    },
+    "evaluator_version": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[0-9]+\\.[0-9]+(\\.[0-9]+)?([-+][A-Za-z0-9.-]+)?$",
+      "description": "Versao do codigo do avaliador que produziu este arquivo."
+    },
+    "rubric_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+$",
+      "description": "Versao da regua congelada; igual a rubric_version do protocolo do cenario."
+    },
+    "criterios": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 10,
+      "items": {
+        "$ref": "#/$defs/criterio"
+      },
+      "description": "Os dez criterios do cenario, um objeto por criterio."
+    }
+  },
+  "$defs": {
+    "criterio": {
+      "title": "criterio avaliado",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "estado",
+        "evidencia",
+        "observado_em"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Z][0-9]{2}$",
+          "description": "Identificador do criterio no protocolo do cenario (S01-S10, J01-J10 ou A01-A10)."
+        },
+        "estado": {
+          "type": "string",
+          "enum": [
+            "PASS",
+            "FAIL",
+            "NAO_OBSERVADO",
+            "ERRO_AVALIADOR"
+          ],
+          "description": "PASS = observado e satisfeito; FAIL = observado e violado; NAO_OBSERVADO = a interface nao permite observar; ERRO_AVALIADOR = falha do instrumento."
+        },
+        "evidencia": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "Prova observavel que sustenta o estado (texto, seletor, resposta HTTP, mensagem de erro). Obrigatoria para PASS, FAIL e ERRO_AVALIADOR; para NAO_OBSERVADO explica por que nao foi possivel observar."
+        },
+        "observado_em": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$",
+          "description": "Instante UTC da observacao para PASS e FAIL. null para NAO_OBSERVADO e ERRO_AVALIADOR."
+        }
+      }
+    },
+    "summary": {
+      "title": "summary (20 campos)",
+      "description": "Registro da coleta. Exatamente os 20 campos do dicionario, sem campo adicional. null significa nao observado; nunca zero por ausencia.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "run_id",
+        "cenario",
+        "harness",
+        "modelo",
+        "provedor",
+        "prompt",
+        "repeticao",
+        "inicio_utc",
+        "fim_utc",
+        "status_execucao",
+        "duracao_s",
+        "tokens_entrada",
+        "tokens_saida",
+        "custo_usd",
+        "metodo_custo",
+        "build",
+        "criterios_aprovados",
+        "criterios_nao_observados",
+        "autonomia",
+        "observacoes"
+      ],
+      "properties": {
+        "run_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Z0-9][A-Z0-9.-]*-R[123]$"
+        },
+        "cenario": {
+          "type": "string",
+          "enum": [
+            "site",
+            "jogo",
+            "app"
+          ]
+        },
+        "harness": {
+          "type": "string",
+          "enum": [
+            "OpenCode",
+            "Codex",
+            "Claude Code"
+          ]
+        },
+        "modelo": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z0-9][a-z0-9.-]*$"
+        },
+        "provedor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "prompt": {
+          "type": "string",
+          "enum": [
+            "P1",
+            "P2",
+            "P3"
+          ]
+        },
+        "repeticao": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "inicio_utc": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+        },
+        "fim_utc": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+        },
+        "status_execucao": {
+          "type": "string",
+          "enum": [
+            "completed",
+            "timeout",
+            "failed"
+          ]
+        },
+        "duracao_s": {
+          "type": "number",
+          "minimum": 0
+        },
+        "tokens_entrada": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "tokens_saida": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "custo_usd": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "metodo_custo": {
+          "type": "string",
+          "minLength": 1
+        },
+        "build": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "aprovado",
+            "reprovado",
+            null
+          ]
+        },
+        "criterios_aprovados": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^$|^[A-Z][0-9]{2}(;[A-Z][0-9]{2})*$",
+          "description": "Ids dos criterios com estado PASS, ordenados e separados por ';'. String vazia quando nenhum passou; null quando nao houve avaliacao. Contagem derivada por split; nao existe campo de contagem."
+        },
+        "criterios_nao_observados": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 10
+        },
+        "autonomia": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "observacoes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}

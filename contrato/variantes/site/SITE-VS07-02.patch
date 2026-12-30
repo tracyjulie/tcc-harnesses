@@ -1,0 +1,13 @@
+diff --git a/app.js b/app.js
+index a9d4d65..0791c0a 100644
+--- a/app.js
++++ b/app.js
+@@ -144,7 +144,7 @@ function renderizarInscricoes() {
+ function mostrarErro(texto) {
+   const erro = $("#erro-form");
+   const sucesso = $("#sucesso");
+-  erro.textContent = texto;
++  erro.textContent = 'Dados invalidos.';
+   erro.hidden = false;
+   sucesso.textContent = "";
+   sucesso.hidden = true;

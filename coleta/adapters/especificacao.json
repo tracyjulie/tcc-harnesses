@@ -1,0 +1,38 @@
+{
+  "opencode": {
+    "nome": "OpenCode",
+    "executavel": "opencode",
+    "endpoint": "/v1/chat/completions",
+    "protocolo": "chat_completions",
+    "formato_eventos": "json",
+    "comando_versao": "opencode --version",
+    "ferramentas": ["bash", "read", "write", "edit", "patch", "grep", "glob", "todowrite", "task"],
+    "variaveis": ["OPENAI_BASE_URL", "OPENAI_API_KEY", "TCC_ROTEADOR_KEY"],
+    "le_prompt": "argv",
+    "config_home": ".config/opencode/opencode.json"
+  },
+  "codex": {
+    "nome": "Codex",
+    "executavel": "codex",
+    "endpoint": "/v1/responses",
+    "protocolo": "responses",
+    "formato_eventos": "json",
+    "comando_versao": "codex --version",
+    "ferramentas": ["shell", "apply_patch", "view_image"],
+    "variaveis": ["OPENAI_BASE_URL", "OPENAI_API_KEY", "TCC_ROTEADOR_KEY"],
+    "le_prompt": "stdin",
+    "config_home": ".codex/config.toml"
+  },
+  "claude-code": {
+    "nome": "Claude Code",
+    "executavel": "claude",
+    "endpoint": "/v1/messages",
+    "protocolo": "messages",
+    "formato_eventos": "stream-json",
+    "comando_versao": "claude --version",
+    "ferramentas": ["Read", "Write", "Edit", "Bash", "Glob", "Grep", "TodoWrite"],
+    "variaveis": ["ANTHROPIC_BASE_URL", "ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_API_KEY", "TCC_ROTEADOR_KEY"],
+    "le_prompt": "argv",
+    "config_home": ".claude/settings.json"
+  }
+}

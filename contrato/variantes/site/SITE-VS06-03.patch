@@ -1,0 +1,13 @@
+diff --git a/app.js b/app.js
+index a9d4d65..e2bfd65 100644
+--- a/app.js
++++ b/app.js
+@@ -163,7 +163,7 @@ function validarInscricao(nome, email, palestra) {
+   if (nome.length < 3) {
+     return "Informe um nome com pelo menos 3 caracteres.";
+   }
+-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
++  if (!/^(?=.*[A-Z])[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+     return "Informe um endereço de e-mail válido.";
+   }
+   if (!palestra) {

@@ -1,0 +1,22 @@
+{
+  "run_id": "SITE-CODEX-CLAUDE-HAIKU-5-5-P2-R2",
+  "cenario": "site",
+  "harness": "Codex",
+  "modelo": "claude-haiku-5-5",
+  "provedor": "Anthropic",
+  "prompt": "P2",
+  "repeticao": 2,
+  "inicio_utc": "2026-11-21T13:00:00Z",
+  "fim_utc": "2026-11-21T14:00:00Z",
+  "status_execucao": "timeout",
+  "duracao_s": 3600.0,
+  "tokens_entrada": null,
+  "tokens_saida": null,
+  "custo_usd": null,
+  "metodo_custo": "nao_coletado",
+  "build": null,
+  "criterios_aprovados": null,
+  "criterios_nao_observados": null,
+  "autonomia": 0.0,
+  "observacoes": "fixture sintetica; timeout de 3600 s"
+}

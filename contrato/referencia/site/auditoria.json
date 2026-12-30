@@ -1,0 +1,21 @@
+{
+  "cenario": "site",
+  "reference_version": "1.0.0",
+  "reference_path": "contrato/referencia/site",
+  "reference_sha256": "5fc3df02f166eb79d8b6274aa9113eac0d9a4575047f5893552ca25f3d31bff3",
+  "vetor": {
+    "S01": "PASS",
+    "S02": "PASS",
+    "S03": "PASS",
+    "S04": "PASS",
+    "S05": "PASS",
+    "S06": "PASS",
+    "S07": "PASS",
+    "S08": "PASS",
+    "S09": "PASS",
+    "S10": "PASS"
+  },
+  "auditado_em": "2026-11-22T20:03:56Z",
+  "evidencia": "protocolo/evidencias/relatorios/auditoria-referencia-site-20261122T200356Z.md",
+  "correcoes": []
+}

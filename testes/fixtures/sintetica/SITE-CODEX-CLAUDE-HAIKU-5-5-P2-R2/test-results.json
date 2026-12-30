@@ -1,0 +1,67 @@
+{
+  "run_id": "SITE-CODEX-CLAUDE-HAIKU-5-5-P2-R2",
+  "evaluator_version": "1.0.0-sintetica",
+  "rubric_version": "1.0",
+  "criterios": [
+    {
+      "id": "S01",
+      "estado": "PASS",
+      "evidencia": "sintetica: snapshot parcial ainda builda e abre",
+      "observado_em": "2026-11-21T14:05:00Z"
+    },
+    {
+      "id": "S02",
+      "estado": "PASS",
+      "evidencia": "sintetica: menu e teclado navegam entre as secoes",
+      "observado_em": "2026-11-21T14:05:01Z"
+    },
+    {
+      "id": "S03",
+      "estado": "PASS",
+      "evidencia": "sintetica: seis palestras com trilha reconhecivel",
+      "observado_em": "2026-11-21T14:05:02Z"
+    },
+    {
+      "id": "S04",
+      "estado": "PASS",
+      "evidencia": "sintetica: filtro reduz e restaura a lista",
+      "observado_em": "2026-11-21T14:05:03Z"
+    },
+    {
+      "id": "S05",
+      "estado": "PASS",
+      "evidencia": "sintetica: tres palestrantes distintos com nome visivel",
+      "observado_em": "2026-11-21T14:05:04Z"
+    },
+    {
+      "id": "S06",
+      "estado": "PASS",
+      "evidencia": "sintetica: inscricao valida aceita com todos os obrigatorios",
+      "observado_em": "2026-11-21T14:05:05Z"
+    },
+    {
+      "id": "S07",
+      "estado": "PASS",
+      "evidencia": "sintetica: tres entradas invalidas rejeitadas com mensagem",
+      "observado_em": "2026-11-21T14:05:06Z"
+    },
+    {
+      "id": "S08",
+      "estado": "FAIL",
+      "evidencia": "sintetica: inscricao some apos recarregar",
+      "observado_em": "2026-11-21T14:05:07Z"
+    },
+    {
+      "id": "S09",
+      "estado": "PASS",
+      "evidencia": "sintetica: repeticao nao altera a contagem persistida",
+      "observado_em": "2026-11-21T14:05:08Z"
+    },
+    {
+      "id": "S10",
+      "estado": "PASS",
+      "evidencia": "sintetica: layout sem sobreposicao em 360, 768 e 1440 px",
+      "observado_em": "2026-11-21T14:05:09Z"
+    }
+  ]
+}

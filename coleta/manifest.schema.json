@@ -1,0 +1,345 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tcc-harnesses.local/coleta/manifest.schema.json",
+  "title": "manifest de rodada de coleta",
+  "description": "Registro tecnico da rodada. Nao contem valor de chave, token, cookie ou credencial. O summary de 20 campos fica em contrato/esquema.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "manifest_version",
+    "collector_version",
+    "base_commit",
+    "run_id",
+    "cenario",
+    "onda",
+    "ordem",
+    "repeticao",
+    "harness",
+    "harness_nome",
+    "harness_versao",
+    "modelo",
+    "modelo_id",
+    "modelo_efetivo",
+    "provedor_declarado",
+    "provedor_efetivo",
+    "provedor_verificado",
+    "roteador",
+    "endpoint",
+    "ferramentas",
+    "parametros_inferencia",
+    "prompt",
+    "prompt_arquivo",
+    "prompt_sha256",
+    "prompt_exec_sha256",
+    "inicio_utc",
+    "fim_utc",
+    "duracao_s",
+    "status_execucao",
+    "exit_code",
+    "timeout_s",
+    "isolamento",
+    "imagem",
+    "imagem_id",
+    "politica_rede",
+    "politica_rede_preparacao",
+    "limites_conteiner",
+    "ambiente",
+    "starter",
+    "starter_sha256",
+    "lockfile_sha256",
+    "node_version",
+    "npm_version",
+    "npm_ci",
+    "workspace_sha256",
+    "snapshot_sha256",
+    "snapshot_arquivos",
+    "artefatos",
+    "summary_sha256",
+    "events_summary_sha256",
+    "hash_fila",
+    "hash_protocolo",
+    "autorizacao_sha256",
+    "preflight",
+    "custo_teto_usd",
+    "custo_projetado_usd",
+    "custo_oficial_usd",
+    "metodo_custo",
+    "avisos",
+    "redacao"
+  ],
+  "properties": {
+    "manifest_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+$"
+    },
+    "collector_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "base_commit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "pattern": "^[A-Z0-9][A-Z0-9.-]*-R[123]$"
+    },
+    "cenario": {
+      "type": "string",
+      "enum": ["site", "jogo", "app"]
+    },
+    "onda": {
+      "type": "string",
+      "enum": ["R1", "R2", "R3"]
+    },
+    "ordem": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 81
+    },
+    "repeticao": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 3
+    },
+    "harness": {
+      "type": "string",
+      "enum": ["opencode", "codex", "claude-code"]
+    },
+    "harness_nome": {
+      "type": "string",
+      "enum": ["OpenCode", "Codex", "Claude Code"]
+    },
+    "harness_versao": {
+      "type": "string",
+      "minLength": 1
+    },
+    "modelo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "modelo_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "modelo_efetivo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "provedor_declarado": {
+      "type": "string",
+      "minLength": 1
+    },
+    "provedor_efetivo": {
+      "type": ["string", "null"]
+    },
+    "provedor_verificado": {
+      "type": "boolean"
+    },
+    "roteador": {
+      "type": "string",
+      "enum": ["openrouter", "9router"]
+    },
+    "endpoint": {
+      "type": "string",
+      "enum": ["/v1/chat/completions", "/v1/responses", "/v1/messages"]
+    },
+    "ferramentas": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1}
+    },
+    "parametros_inferencia": {
+      "type": "object"
+    },
+    "prompt": {
+      "type": "string",
+      "enum": ["P1", "P2", "P3"]
+    },
+    "prompt_arquivo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "prompt_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "prompt_exec_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "inicio_utc": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+    },
+    "fim_utc": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+    },
+    "duracao_s": {
+      "type": "number",
+      "minimum": 0
+    },
+    "status_execucao": {
+      "type": "string",
+      "enum": ["completed", "timeout", "failed"]
+    },
+    "exit_code": {
+      "type": ["integer", "null"]
+    },
+    "timeout_s": {
+      "type": "number",
+      "minimum": 0
+    },
+    "isolamento": {
+      "type": "string",
+      "enum": ["docker", "local"]
+    },
+    "imagem": {
+      "type": "string",
+      "minLength": 1
+    },
+    "imagem_id": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "politica_rede": {
+      "type": "string",
+      "minLength": 1
+    },
+    "politica_rede_preparacao": {
+      "type": "string",
+      "minLength": 1
+    },
+    "limites_conteiner": {
+      "type": "object"
+    },
+    "ambiente": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["presente"],
+        "properties": {
+          "presente": {"type": "boolean"}
+        }
+      }
+    },
+    "starter": {
+      "type": "string",
+      "minLength": 1
+    },
+    "starter_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "lockfile_sha256": {
+      "type": ["string", "null"],
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "node_version": {
+      "type": ["string", "null"]
+    },
+    "npm_version": {
+      "type": ["string", "null"]
+    },
+    "npm_ci": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ok", "exit_code", "duracao_s"],
+      "properties": {
+        "ok": {"type": "boolean"},
+        "exit_code": {"type": ["integer", "null"]},
+        "duracao_s": {"type": ["number", "null"], "minimum": 0}
+      }
+    },
+    "workspace_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "snapshot_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "snapshot_arquivos": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "artefatos": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["sha256", "bytes"],
+        "properties": {
+          "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "bytes": {"type": "integer", "minimum": 0}
+        }
+      }
+    },
+    "summary_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "events_summary_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "hash_fila": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "hash_protocolo": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "autorizacao_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "preflight": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["nome", "estado", "motivo"],
+        "properties": {
+          "nome": {"type": "string", "minLength": 1},
+          "estado": {
+            "type": "string",
+            "enum": ["OK", "FALHA", "NAO VERIFICADO", "NÃO VERIFICADO"]
+          },
+          "motivo": {"type": "string"}
+        }
+      }
+    },
+    "custo_teto_usd": {
+      "type": "number",
+      "minimum": 0
+    },
+    "custo_projetado_usd": {
+      "type": "number",
+      "minimum": 0
+    },
+    "custo_oficial_usd": {
+      "type": ["number", "null"],
+      "minimum": 0
+    },
+    "metodo_custo": {
+      "type": "string",
+      "enum": ["oficial_por_geracao", "nao_coletado"]
+    },
+    "avisos": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "redacao": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["aplicada", "ocorrencias"],
+      "properties": {
+        "aplicada": {"type": "boolean"},
+        "ocorrencias": {"type": "integer", "minimum": 0}
+      }
+    }
+  }
+}

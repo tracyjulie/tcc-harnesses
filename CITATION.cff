@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Se você usar este software ou os dados, cite conforme abaixo."
+title: "TCC Harnesses"
+authors:
+  - family-names: "Calabrez"
+    given-names: "Tracy Julie"
+    affiliation: "Instituto Federal do Espírito Santo, Campus Cachoeiro de Itapemirim"
+type: software
+license: MIT
+repository-code: "https://github.com/tracyjulie/tcc-harnesses"
+date-released: 2026-12-12
+version: "1.1.0"
+doi: "10.5281/zenodo.25137484"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25137484"
+    description: "Documentação de reprodutibilidade (v1.1.0)"
+  - type: doi
+    value: "10.5281/zenodo.24738479"
+    description: "Dados e resultados analisados na monografia (v1.0.0)"

@@ -1,0 +1,10 @@
+{
+  "name": "tecnoif-2026-referencia",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs"
+  }
+}

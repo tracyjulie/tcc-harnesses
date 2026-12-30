@@ -1,0 +1,9 @@
+diff --git a/build.mjs b/build.mjs
+index 04976ff..33f9593 100644
+--- a/build.mjs
++++ b/build.mjs
+@@ -14,3 +14,4 @@ for (const arquivo of obrigatorios) {
+ }
+ 
+ console.log('build: site estatico integro');
++process.exit(3);

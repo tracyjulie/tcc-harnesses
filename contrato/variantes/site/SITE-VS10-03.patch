@@ -1,0 +1,12 @@
+diff --git a/estilos.css b/estilos.css
+index da94f20..9cb7f67 100644
+--- a/estilos.css
++++ b/estilos.css
+@@ -109,6 +109,7 @@ section {
+ 
+ .palestra,
+ .cartao-palestrante {
++  min-width: 1200px;
+   padding: 1rem;
+   background: #ffffff;
+   border: 1px solid #d3dce6;

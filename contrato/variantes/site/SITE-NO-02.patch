@@ -1,0 +1,47 @@
+diff --git a/app.js b/app.js
+index a9d4d65..90fdc3d 100644
+--- a/app.js
++++ b/app.js
+@@ -68,6 +68,7 @@ const PALESTRANTES = [
+ ];
+ 
+ const CHAVE_INSCRICOES = "tecnoif-inscricoes-2026";
++let memoriaInscricoes = [];
+ 
+ const $ = (seletor, raiz = document) => raiz.querySelector(seletor);
+ 
+@@ -113,15 +114,12 @@ function renderizarPalestrantes() {
+ }
+ 
+ function lerInscricoes() {
+-  try {
+-    const valor = JSON.parse(localStorage.getItem(CHAVE_INSCRICOES) || "[]");
+-    return Array.isArray(valor) ? valor : [];
+-  } catch {
+-    return [];
+-  }
++  return memoriaInscricoes;
+ }
+ 
+ function gravarInscricoes(lista) {
++  memoriaInscricoes = lista;
++  return;
+   localStorage.setItem(CHAVE_INSCRICOES, JSON.stringify(lista));
+ }
+ 
+@@ -227,7 +225,6 @@ function iniciarFormulario() {
+     });
+     gravarInscricoes(inscricoes);
+     mostrarSucesso(`Inscrição confirmada para ${nome}.`);
+-    renderizarInscricoes();
+     formulario.reset();
+   });
+ }
+@@ -238,7 +235,6 @@ function iniciar() {
+   iniciarFormulario();
+   renderizarPalestras();
+   renderizarPalestrantes();
+-  renderizarInscricoes();
+ }
+ 
+ iniciar();

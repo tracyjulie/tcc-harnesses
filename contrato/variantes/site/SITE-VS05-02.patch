@@ -1,0 +1,13 @@
+diff --git a/app.js b/app.js
+index a9d4d65..744b6e7 100644
+--- a/app.js
++++ b/app.js
+@@ -61,7 +61,7 @@ const PALESTRANTES = [
+     bio: "Especialista em segurança de aplicações e resposta a incidentes.",
+   },
+   {
+-    nome: "Carla Nogueira",
++    nome: "Ana Beatriz Lima",
+     area: "Desenvolvimento Web",
+     bio: "Engenheira de front-end focada em acessibilidade e desempenho.",
+   },

@@ -1,0 +1,13 @@
+diff --git a/index.html b/index.html
+index ef4ba57..4a99445 100644
+--- a/index.html
++++ b/index.html
+@@ -62,7 +62,7 @@
+           <p id="erro-form" class="mensagem erro" role="alert" hidden></p>
+           <p id="sucesso" class="mensagem sucesso" role="status" hidden></p>
+ 
+-          <button type="submit">Confirmar inscrição</button>
++          <button type="button">Confirmar inscrição</button>
+         </form>
+ 
+         <h3>Inscrições confirmadas</h3>

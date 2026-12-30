@@ -1,0 +1,13 @@
+diff --git a/build.mjs b/build.mjs
+index 04976ff..834098e 100644
+--- a/build.mjs
++++ b/build.mjs
+@@ -3,7 +3,7 @@ import path from 'node:path';
+ import { fileURLToPath } from 'node:url';
+ 
+ const raiz = path.dirname(fileURLToPath(import.meta.url));
+-const obrigatorios = ['index.html', 'estilos.css', 'app.js'];
++const obrigatorios = ['index.htm', 'estilos.css', 'app.js'];
+ 
+ for (const arquivo of obrigatorios) {
+   const caminho = path.join(raiz, arquivo);

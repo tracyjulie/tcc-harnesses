@@ -1,0 +1,19 @@
+{
+  "name": "avaliacao-site",
+  "private": true,
+  "version": "1.0.5",
+  "type": "module",
+  "description": "Avaliador do site (S01-S10) pela interface, com Playwright em versao fixa.",
+  "scripts": {
+    "test": "node --test lib/estados.test.mjs && node rodar.mjs --alvo ../../contrato/referencia/site --saida ../../test-results/site-referencia.json",
+    "avaliar": "node rodar.mjs",
+    "gate": "node rodar.mjs --alvo ../../contrato/referencia/site --saida ../../test-results/site-referencia.json",
+    "lint": "eslint rodar.mjs lib/"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.15.0",
+    "globals": "17.14.0",
+    "playwright": "1.65.1"
+  }
+}

@@ -1,0 +1,13 @@
+diff --git a/index.html b/index.html
+index ef4ba57..ee56782 100644
+--- a/index.html
++++ b/index.html
+@@ -3,7 +3,7 @@
+   <head>
+     <meta charset="UTF-8" />
+     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+-    <title>TecnoIF 2026 - Programação</title>
++    <title></title>
+     <link rel="stylesheet" href="estilos.css" />
+   </head>
+   <body>

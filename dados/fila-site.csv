@@ -1,0 +1,82 @@
+ordem,onda,run_id,cenario,harness,modelo,rota,provedor,prompt,repeticao,semente
+1,R1,SITE-CODEX-CLAUDE-HAIKU-5-5-P2-R1,site,codex,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P2,1,2278652514
+2,R1,SITE-CLAUDE-CODE-GPT-6-LUNA-P3-R1,site,claude-code,GPT-6 Luna,gpt-6-luna,OpenAI,P3,1,2278652514
+3,R1,SITE-OPENCODE-DEEPSEEK-V4.1-FLASH-P2-R1,site,opencode,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P2,1,2278652514
+4,R1,SITE-CLAUDE-CODE-CLAUDE-HAIKU-5-5-P2-R1,site,claude-code,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P2,1,2278652514
+5,R1,SITE-OPENCODE-CLAUDE-HAIKU-5-5-P1-R1,site,opencode,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P1,1,2278652514
+6,R1,SITE-CLAUDE-CODE-CLAUDE-HAIKU-5-5-P1-R1,site,claude-code,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P1,1,2278652514
+7,R1,SITE-OPENCODE-GPT-6-LUNA-P2-R1,site,opencode,GPT-6 Luna,gpt-6-luna,OpenAI,P2,1,2278652514
+8,R1,SITE-OPENCODE-CLAUDE-HAIKU-5-5-P2-R1,site,opencode,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P2,1,2278652514
+9,R1,SITE-CODEX-CLAUDE-HAIKU-5-5-P1-R1,site,codex,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P1,1,2278652514
+10,R1,SITE-CODEX-DEEPSEEK-V4.1-FLASH-P3-R1,site,codex,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P3,1,2278652514
+11,R1,SITE-CODEX-GPT-6-LUNA-P3-R1,site,codex,GPT-6 Luna,gpt-6-luna,OpenAI,P3,1,2278652514
+12,R1,SITE-OPENCODE-GPT-6-LUNA-P3-R1,site,opencode,GPT-6 Luna,gpt-6-luna,OpenAI,P3,1,2278652514
+13,R1,SITE-CLAUDE-CODE-GPT-6-LUNA-P2-R1,site,claude-code,GPT-6 Luna,gpt-6-luna,OpenAI,P2,1,2278652514
+14,R1,SITE-OPENCODE-DEEPSEEK-V4.1-FLASH-P3-R1,site,opencode,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P3,1,2278652514
+15,R1,SITE-CLAUDE-CODE-GPT-6-LUNA-P1-R1,site,claude-code,GPT-6 Luna,gpt-6-luna,OpenAI,P1,1,2278652514
+16,R1,SITE-CLAUDE-CODE-DEEPSEEK-V4.1-FLASH-P1-R1,site,claude-code,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P1,1,2278652514
+17,R1,SITE-CLAUDE-CODE-CLAUDE-HAIKU-5-5-P3-R1,site,claude-code,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P3,1,2278652514
+18,R1,SITE-CODEX-GPT-6-LUNA-P2-R1,site,codex,GPT-6 Luna,gpt-6-luna,OpenAI,P2,1,2278652514
+19,R1,SITE-OPENCODE-CLAUDE-HAIKU-5-5-P3-R1,site,opencode,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P3,1,2278652514
+20,R1,SITE-CODEX-DEEPSEEK-V4.1-FLASH-P2-R1,site,codex,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P2,1,2278652514
+21,R1,SITE-OPENCODE-GPT-6-LUNA-P1-R1,site,opencode,GPT-6 Luna,gpt-6-luna,OpenAI,P1,1,2278652514
+22,R1,SITE-CLAUDE-CODE-DEEPSEEK-V4.1-FLASH-P3-R1,site,claude-code,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P3,1,2278652514
+23,R1,SITE-CODEX-CLAUDE-HAIKU-5-5-P3-R1,site,codex,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P3,1,2278652514
+24,R1,SITE-CODEX-GPT-6-LUNA-P1-R1,site,codex,GPT-6 Luna,gpt-6-luna,OpenAI,P1,1,2278652514
+25,R1,SITE-CLAUDE-CODE-DEEPSEEK-V4.1-FLASH-P2-R1,site,claude-code,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P2,1,2278652514
+26,R1,SITE-CODEX-DEEPSEEK-V4.1-FLASH-P1-R1,site,codex,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P1,1,2278652514
+27,R1,SITE-OPENCODE-DEEPSEEK-V4.1-FLASH-P1-R1,site,opencode,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P1,1,2278652514
+28,R2,SITE-OPENCODE-DEEPSEEK-V4.1-FLASH-P3-R2,site,opencode,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P3,2,149764038
+29,R2,SITE-CODEX-GPT-6-LUNA-P2-R2,site,codex,GPT-6 Luna,gpt-6-luna,OpenAI,P2,2,149764038
+30,R2,SITE-CLAUDE-CODE-DEEPSEEK-V4.1-FLASH-P1-R2,site,claude-code,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P1,2,149764038
+31,R2,SITE-CODEX-CLAUDE-HAIKU-5-5-P1-R2,site,codex,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P1,2,149764038
+32,R2,SITE-OPENCODE-GPT-6-LUNA-P3-R2,site,opencode,GPT-6 Luna,gpt-6-luna,OpenAI,P3,2,149764038
+33,R2,SITE-CLAUDE-CODE-GPT-6-LUNA-P1-R2,site,claude-code,GPT-6 Luna,gpt-6-luna,OpenAI,P1,2,149764038
+34,R2,SITE-CODEX-DEEPSEEK-V4.1-FLASH-P2-R2,site,codex,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P2,2,149764038
+35,R2,SITE-CODEX-DEEPSEEK-V4.1-FLASH-P1-R2,site,codex,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P1,2,149764038
+36,R2,SITE-CLAUDE-CODE-GPT-6-LUNA-P2-R2,site,claude-code,GPT-6 Luna,gpt-6-luna,OpenAI,P2,2,149764038
+37,R2,SITE-CLAUDE-CODE-DEEPSEEK-V4.1-FLASH-P3-R2,site,claude-code,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P3,2,149764038
+38,R2,SITE-CODEX-CLAUDE-HAIKU-5-5-P2-R2,site,codex,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P2,2,149764038
+39,R2,SITE-CLAUDE-CODE-DEEPSEEK-V4.1-FLASH-P2-R2,site,claude-code,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P2,2,149764038
+40,R2,SITE-OPENCODE-DEEPSEEK-V4.1-FLASH-P2-R2,site,opencode,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P2,2,149764038
+41,R2,SITE-OPENCODE-DEEPSEEK-V4.1-FLASH-P1-R2,site,opencode,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P1,2,149764038
+42,R2,SITE-OPENCODE-CLAUDE-HAIKU-5-5-P3-R2,site,opencode,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P3,2,149764038
+43,R2,SITE-CLAUDE-CODE-CLAUDE-HAIKU-5-5-P3-R2,site,claude-code,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P3,2,149764038
+44,R2,SITE-CODEX-DEEPSEEK-V4.1-FLASH-P3-R2,site,codex,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P3,2,149764038
+45,R2,SITE-OPENCODE-CLAUDE-HAIKU-5-5-P2-R2,site,opencode,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P2,2,149764038
+46,R2,SITE-CODEX-GPT-6-LUNA-P3-R2,site,codex,GPT-6 Luna,gpt-6-luna,OpenAI,P3,2,149764038
+47,R2,SITE-CODEX-CLAUDE-HAIKU-5-5-P3-R2,site,codex,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P3,2,149764038
+48,R2,SITE-OPENCODE-CLAUDE-HAIKU-5-5-P1-R2,site,opencode,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P1,2,149764038
+49,R2,SITE-CLAUDE-CODE-CLAUDE-HAIKU-5-5-P1-R2,site,claude-code,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P1,2,149764038
+50,R2,SITE-CLAUDE-CODE-CLAUDE-HAIKU-5-5-P2-R2,site,claude-code,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P2,2,149764038
+51,R2,SITE-CODEX-GPT-6-LUNA-P1-R2,site,codex,GPT-6 Luna,gpt-6-luna,OpenAI,P1,2,149764038
+52,R2,SITE-OPENCODE-GPT-6-LUNA-P1-R2,site,opencode,GPT-6 Luna,gpt-6-luna,OpenAI,P1,2,149764038
+53,R2,SITE-CLAUDE-CODE-GPT-6-LUNA-P3-R2,site,claude-code,GPT-6 Luna,gpt-6-luna,OpenAI,P3,2,149764038
+54,R2,SITE-OPENCODE-GPT-6-LUNA-P2-R2,site,opencode,GPT-6 Luna,gpt-6-luna,OpenAI,P2,2,149764038
+55,R3,SITE-CODEX-DEEPSEEK-V4.1-FLASH-P3-R3,site,codex,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P3,3,2989130751
+56,R3,SITE-CODEX-GPT-6-LUNA-P1-R3,site,codex,GPT-6 Luna,gpt-6-luna,OpenAI,P1,3,2989130751
+57,R3,SITE-OPENCODE-DEEPSEEK-V4.1-FLASH-P3-R3,site,opencode,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P3,3,2989130751
+58,R3,SITE-CODEX-CLAUDE-HAIKU-5-5-P1-R3,site,codex,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P1,3,2989130751
+59,R3,SITE-CODEX-GPT-6-LUNA-P2-R3,site,codex,GPT-6 Luna,gpt-6-luna,OpenAI,P2,3,2989130751
+60,R3,SITE-CLAUDE-CODE-DEEPSEEK-V4.1-FLASH-P2-R3,site,claude-code,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P2,3,2989130751
+61,R3,SITE-OPENCODE-DEEPSEEK-V4.1-FLASH-P2-R3,site,opencode,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P2,3,2989130751
+62,R3,SITE-CODEX-DEEPSEEK-V4.1-FLASH-P2-R3,site,codex,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P2,3,2989130751
+63,R3,SITE-CLAUDE-CODE-CLAUDE-HAIKU-5-5-P3-R3,site,claude-code,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P3,3,2989130751
+64,R3,SITE-CODEX-DEEPSEEK-V4.1-FLASH-P1-R3,site,codex,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P1,3,2989130751
+65,R3,SITE-CLAUDE-CODE-DEEPSEEK-V4.1-FLASH-P1-R3,site,claude-code,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P1,3,2989130751
+66,R3,SITE-OPENCODE-CLAUDE-HAIKU-5-5-P1-R3,site,opencode,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P1,3,2989130751
+67,R3,SITE-OPENCODE-DEEPSEEK-V4.1-FLASH-P1-R3,site,opencode,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P1,3,2989130751
+68,R3,SITE-CLAUDE-CODE-DEEPSEEK-V4.1-FLASH-P3-R3,site,claude-code,DeepSeek V4.1 Flash,deepseek-v4.1-flash,DeepInfra,P3,3,2989130751
+69,R3,SITE-OPENCODE-CLAUDE-HAIKU-5-5-P2-R3,site,opencode,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P2,3,2989130751
+70,R3,SITE-CLAUDE-CODE-GPT-6-LUNA-P2-R3,site,claude-code,GPT-6 Luna,gpt-6-luna,OpenAI,P2,3,2989130751
+71,R3,SITE-OPENCODE-CLAUDE-HAIKU-5-5-P3-R3,site,opencode,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P3,3,2989130751
+72,R3,SITE-CLAUDE-CODE-GPT-6-LUNA-P3-R3,site,claude-code,GPT-6 Luna,gpt-6-luna,OpenAI,P3,3,2989130751
+73,R3,SITE-CLAUDE-CODE-GPT-6-LUNA-P1-R3,site,claude-code,GPT-6 Luna,gpt-6-luna,OpenAI,P1,3,2989130751
+74,R3,SITE-OPENCODE-GPT-6-LUNA-P2-R3,site,opencode,GPT-6 Luna,gpt-6-luna,OpenAI,P2,3,2989130751
+75,R3,SITE-CLAUDE-CODE-CLAUDE-HAIKU-5-5-P2-R3,site,claude-code,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P2,3,2989130751
+76,R3,SITE-CLAUDE-CODE-CLAUDE-HAIKU-5-5-P1-R3,site,claude-code,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P1,3,2989130751
+77,R3,SITE-CODEX-CLAUDE-HAIKU-5-5-P2-R3,site,codex,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P2,3,2989130751
+78,R3,SITE-CODEX-GPT-6-LUNA-P3-R3,site,codex,GPT-6 Luna,gpt-6-luna,OpenAI,P3,3,2989130751
+79,R3,SITE-OPENCODE-GPT-6-LUNA-P1-R3,site,opencode,GPT-6 Luna,gpt-6-luna,OpenAI,P1,3,2989130751
+80,R3,SITE-OPENCODE-GPT-6-LUNA-P3-R3,site,opencode,GPT-6 Luna,gpt-6-luna,OpenAI,P3,3,2989130751
+81,R3,SITE-CODEX-CLAUDE-HAIKU-5-5-P3-R3,site,codex,Claude Haiku 5.5,claude-haiku-5-5,Anthropic,P3,3,2989130751

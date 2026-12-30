@@ -1,0 +1,13 @@
+diff --git a/app.js b/app.js
+index a9d4d65..befc907 100644
+--- a/app.js
++++ b/app.js
+@@ -87,7 +87,7 @@ function criarCartaoPalestra(palestra) {
+ function renderizarPalestras(trilha = "") {
+   const lista = trilha
+     ? PALESTRAS.filter((palestra) => palestra.trilha === trilha)
+-    : PALESTRAS;
++    : PALESTRAS.slice(0, 5);
+   const alvo = $("#lista-palestras");
+   alvo.replaceChildren(...lista.map(criarCartaoPalestra));
+   $("#contagem-palestras").textContent =

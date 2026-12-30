@@ -1,0 +1,13 @@
+diff --git a/index.html b/index.html
+index ef4ba57..a4589e2 100644
+--- a/index.html
++++ b/index.html
+@@ -16,7 +16,7 @@
+         <ul>
+           <li><a href="#palestras">Palestras</a></li>
+           <li><a href="#palestrantes">Palestrantes</a></li>
+-          <li><a href="#inscricao">Inscrição</a></li>
++          <li><a href="#inscricao-inexistente">Inscrição</a></li>
+         </ul>
+       </nav>
+     </header>

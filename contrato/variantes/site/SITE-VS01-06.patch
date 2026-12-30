@@ -1,0 +1,79 @@
+diff --git a/index.html b/index.html
+--- a/index.html
++++ b/index.html
+@@ -7,74 +7,6 @@
+     <link rel="stylesheet" href="estilos.css" />
+   </head>
+   <body>
+-    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+-
+-    <header class="cabecalho">
+-      <h1>TecnoIF 2026</h1>
+-      <p>Programação de palestras por trilha</p>
+-      <nav aria-label="Navegação principal">
+-        <ul>
+-          <li><a href="#palestras">Palestras</a></li>
+-          <li><a href="#palestrantes">Palestrantes</a></li>
+-          <li><a href="#inscricao">Inscrição</a></li>
+-        </ul>
+-      </nav>
+-    </header>
+-
+-    <main id="conteudo">
+-      <section id="palestras" aria-labelledby="titulo-palestras">
+-        <h2 id="titulo-palestras">Palestras</h2>
+-        <div class="filtro">
+-          <label for="filtro-trilha">Filtrar por trilha</label>
+-          <select id="filtro-trilha">
+-            <option value="">Todas as trilhas</option>
+-          </select>
+-        </div>
+-        <p id="contagem-palestras" class="contagem" aria-live="polite"></p>
+-        <ul id="lista-palestras" class="grade"></ul>
+-      </section>
+-
+-      <section id="palestrantes" aria-labelledby="titulo-palestrantes">
+-        <h2 id="titulo-palestrantes">Palestrantes</h2>
+-        <ul id="lista-palestrantes" class="grade"></ul>
+-      </section>
+-
+-      <section id="inscricao" aria-labelledby="titulo-inscricao">
+-        <h2 id="titulo-inscricao">Inscrição</h2>
+-        <p>Preencha nome, e-mail e escolha uma palestra.</p>
+-
+-        <form id="form-inscricao" novalidate>
+-          <div class="campo">
+-            <label for="nome">Nome completo</label>
+-            <input id="nome" name="nome" type="text" autocomplete="name" required />
+-          </div>
+-          <div class="campo">
+-            <label for="email">E-mail</label>
+-            <input id="email" name="email" type="email" autocomplete="email" required />
+-          </div>
+-          <div class="campo">
+-            <label for="palestra">Palestra</label>
+-            <select id="palestra" name="palestra" required>
+-              <option value="">Selecione uma palestra</option>
+-            </select>
+-          </div>
+-
+-          <p id="erro-form" class="mensagem erro" role="alert" hidden></p>
+-          <p id="sucesso" class="mensagem sucesso" role="status" hidden></p>
+-
+-          <button type="submit">Confirmar inscrição</button>
+-        </form>
+-
+-        <h3>Inscrições confirmadas</h3>
+-        <p id="contagem-inscricoes" class="contagem" aria-live="polite"></p>
+-        <ul id="lista-inscricoes" class="inscricoes"></ul>
+-      </section>
+-    </main>
+-
+-    <footer class="rodape">
+-      <p>TecnoIF 2026 - evento de exemplo para avaliação.</p>
+-    </footer>
+-
+-    <script type="module" src="app.js"></script>
++    <main id="conteudo"><p>Em breve.</p></main>
+   </body>
+ </html>

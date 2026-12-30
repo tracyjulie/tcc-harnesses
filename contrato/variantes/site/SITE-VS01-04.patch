@@ -1,0 +1,12 @@
+diff --git a/index.html b/index.html
+index ef4ba57..81fa1c8 100644
+--- a/index.html
++++ b/index.html
+@@ -75,6 +75,7 @@
+       <p>TecnoIF 2026 - evento de exemplo para avaliação.</p>
+     </footer>
+ 
++    <script src="recurso-ausente.js"></script>
+     <script type="module" src="app.js"></script>
+   </body>
+ </html>

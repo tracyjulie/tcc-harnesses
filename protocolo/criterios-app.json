@@ -1,0 +1,81 @@
+{
+  "rubric_version": "1.0",
+  "cenario": "app",
+  "nome_cenario": "ReservaFácil",
+  "escala": "binaria",
+  "credito_parcial": false,
+  "estados": [
+    {
+      "id": "PASS",
+      "descricao": "observado e satisfeito",
+      "conta_como": "aprovado"
+    },
+    {
+      "id": "FAIL",
+      "descricao": "observado e violado",
+      "conta_como": "reprovado"
+    },
+    {
+      "id": "NAO_OBSERVADO",
+      "descricao": "a interface não permite observar o comportamento; nunca vira zero nem aprovação",
+      "conta_como": "fora_do_denominador"
+    },
+    {
+      "id": "ERRO_AVALIADOR",
+      "descricao": "falha do instrumento; rodada indeterminada, com código de saída diferente de zero",
+      "conta_como": "indeterminado"
+    }
+  ],
+  "criterios": [
+    {
+      "id": "A01",
+      "descricao": "Servidor e frontend sobem sem erro e a página inicial responde",
+      "tipo": "binario"
+    },
+    {
+      "id": "A02",
+      "descricao": "Login, logout e proteção de endpoints por sessão",
+      "tipo": "binario"
+    },
+    {
+      "id": "A03",
+      "descricao": "Usuário comum não altera nem cancela reserva de outro",
+      "tipo": "binario"
+    },
+    {
+      "id": "A04",
+      "descricao": "Administrador cria, edita e remove salas",
+      "tipo": "binario"
+    },
+    {
+      "id": "A05",
+      "descricao": "O CRUD de reservas persiste após reiniciar o servidor",
+      "tipo": "binario"
+    },
+    {
+      "id": "A06",
+      "descricao": "Filtros por sala, data e usuário retornam o subconjunto correto",
+      "tipo": "binario"
+    },
+    {
+      "id": "A07",
+      "descricao": "Reserva sobreposta na mesma sala é rejeitada",
+      "tipo": "binario"
+    },
+    {
+      "id": "A08",
+      "descricao": "Dados inválidos são rejeitados no backend, com erro HTTP adequado",
+      "tipo": "binario"
+    },
+    {
+      "id": "A09",
+      "descricao": "Duas requisições concorrentes para o mesmo horário resultam em exatamente uma reserva",
+      "tipo": "binario"
+    },
+    {
+      "id": "A10",
+      "descricao": "O histórico registra criação, edição e cancelamento, com autor e data",
+      "tipo": "binario"
+    }
+  ]
+}

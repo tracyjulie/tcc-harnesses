@@ -1,0 +1,31 @@
+# Dados e execuções ficam fora do Git
+runs/
+dados/brutos/
+
+# Dependências e artefatos de build
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+
+# Segredos e ambiente
+.env*
+*.pem
+*.key
+chave*
+
+# Temporários e sistema
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+
+# Evidência bruta e conteúdo interno ficam fora deste snapshot
+protocolo/evidencias/
+REGRAS.md
+
+# Imagem da coleta (tar do docker save) fica fora do Git
+tcc-harness-v1.tar
+tcc-harness-v1.tar.gz
+imagem/

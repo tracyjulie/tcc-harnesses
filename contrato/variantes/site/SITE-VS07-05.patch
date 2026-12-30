@@ -1,0 +1,13 @@
+diff --git a/app.js b/app.js
+index a9d4d65..ea6676b 100644
+--- a/app.js
++++ b/app.js
+@@ -145,7 +145,7 @@ function mostrarErro(texto) {
+   const erro = $("#erro-form");
+   const sucesso = $("#sucesso");
+   erro.textContent = texto;
+-  erro.hidden = false;
++  erro.hidden = true;
+   sucesso.textContent = "";
+   sucesso.hidden = true;
+ }
